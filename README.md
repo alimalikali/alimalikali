@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0e14,50:4a3517,100:e8a33d&height=220&section=header&text=ALI%20MALIK&fontSize=70&fontAlignY=30&fontColor=e8e3da&desc=fullstack%20engineer%20%C2%B7%20builds%20it%2C%20ships%20it%2C%20then%20tries%20to%20break%20it&descAlignY=52&descSize=17" width="100%" alt="header" />
+<img src="assets/hero.svg" width="100%" alt="Ali Malik · fullstack engineer" />
 
 </div>
 
@@ -41,22 +41,22 @@ Main lanes: TypeScript everywhere, Python for ML/vision, Rust when a CLI has to 
 ## II. Featured Cuts
 
 <p align="center">
-  <a href="https://github.com/alimalikali/MCPClinic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=MCPClinic&theme=tokyonight&hide_border=true" alt="MCPClinic" /></a>
-  <a href="https://github.com/alimalikali/IntentLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=IntentLedger&theme=tokyonight&hide_border=true" alt="IntentLedger" /></a>
+  <a href="https://github.com/alimalikali/MCPClinic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=MCPClinic&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="MCPClinic" /></a>
+  <a href="https://github.com/alimalikali/IntentLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=IntentLedger&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="IntentLedger" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/alimalikali/pup-portman"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=pup-portman&theme=tokyonight&hide_border=true" alt="pup-portman" /></a>
-  <a href="https://github.com/alimalikali/Ledgerly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=Ledgerly&theme=tokyonight&hide_border=true" alt="Ledgerly" /></a>
+  <a href="https://github.com/alimalikali/pup-portman"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=pup-portman&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="pup-portman" /></a>
+  <a href="https://github.com/alimalikali/Ledgerly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=Ledgerly&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="Ledgerly" /></a>
 </p>
 
 ## III. The Numbers
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alimalikali&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimalikali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="top langs" />
+  <img src="https://github-readme-stats.vercel.app/api?username=alimalikali&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" height="165" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimalikali&layout=compact&langs_count=8&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&hide_border=true" height="165" alt="top langs" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=alimalikali&theme=tokyonight&hide_border=true" height="165" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=alimalikali&background=0b0e14&title_color=e8a33d&text_color=e8e3da&ring=e8a33d&fire=e8a33d&currStreakLabel=e8a33d&sideLabels=a49d92&dates=a49d92&hide_border=true" height="165" alt="streak" />
 </p>
 
 ## IV. The Graph
@@ -68,9 +68,9 @@ Main lanes: TypeScript everywhere, Python for ML/vision, Rust when a CLI has to 
 ## V. Credits
 
 <p align="center">
-  <a href="https://alizulfiqarmalik.vercel.app/"><img src="https://img.shields.io/badge/portfolio-alizulfiqarmalik.vercel.app-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="portfolio" /></a>
-  <a href="https://www.linkedin.com/in/alizulfiqarmalik"><img src="https://img.shields.io/badge/linkedin-alizulfiqarmalik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="linkedin" /></a>
-  <a href="mailto:ali.polymath.dev@gmail.com"><img src="https://img.shields.io/badge/email-ali.polymath.dev@gmail.com-3FB950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="email" /></a>
+  <a href="https://alizulfiqarmalik.vercel.app/"><img src="https://img.shields.io/badge/portfolio-alizulfiqarmalik.vercel.app-e8a33d?style=for-the-badge&logo=vercel&logoColor=0b0e14&labelColor=0b0e14" alt="portfolio" /></a>
+  <a href="https://www.linkedin.com/in/alizulfiqarmalik"><img src="https://img.shields.io/badge/linkedin-alizulfiqarmalik-e8a33d?style=for-the-badge&logo=linkedin&logoColor=0b0e14&labelColor=0b0e14" alt="linkedin" /></a>
+  <a href="mailto:ali.polymath.dev@gmail.com"><img src="https://img.shields.io/badge/email-ali.polymath.dev@gmail.com-e8a33d?style=for-the-badge&logo=gmail&logoColor=0b0e14&labelColor=0b0e14" alt="email" /></a>
 </p>
 
 <details>
@@ -82,8 +82,8 @@ No sequel planned. This profile is a single release, updated in place.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8a33d,100:0b0e14&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8a33d,100:0b0e14&height=120&section=footer" width="100%" alt="" />
 
-<img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=3FB950&style=flat-square" alt="visitors" />
+<img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=e8a33d&style=flat-square" alt="visitors" />
 
 </div>
