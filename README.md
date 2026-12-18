@@ -74,18 +74,6 @@
 
 <div align="center">
 
-<img src="assets/blueprint/divider.svg" width="100%" alt="" />
-
-</div>
-
-## Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alimalikali/alimalikali/output/snake-dark.svg" alt="Contribution graph eaten by a snake, regenerated daily" />
-</p>
-
-<div align="center">
-
 <img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=0b2545&style=flat-square" alt="Profile visitors" />
 
 </div>
