@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 240" width="1100" height="240" role="img" aria-label="General notes and poetic bio">
+<rect width="1100" height="240" fill="#0b2545"/>
+<defs>
+  <pattern id="grid20" width="20" height="20" patternUnits="userSpaceOnUse">
+    <path d="M20 0H0V20" fill="none" stroke="#dceaf5" stroke-opacity="0.05" stroke-width="1"/>
+  </pattern>
+  <pattern id="grid100" width="100" height="100" patternUnits="userSpaceOnUse">
+    <path d="M100 0H0V100" fill="none" stroke="#dceaf5" stroke-opacity="0.1" stroke-width="1"/>
+  </pattern>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10Z" fill="#dceaf5"/>
+  </marker>
+</defs>
+<rect width="1100" height="240" fill="url(#grid20)"/>
+<rect width="1100" height="240" fill="url(#grid100)"/>
+<g font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" fill="#dceaf5">
+  <g fill="none" stroke="#dceaf5">
+    <rect x="14" y="14" width="1072" height="212" stroke-width="1.4"/>
+    <rect x="20" y="20" width="1060" height="200" stroke-width="0.6" stroke-opacity="0.5"/>
+  </g>
+  
+<text x="34" y="44" font-size="10" letter-spacing="2" fill="#9fd2e8">GENERAL NOTES</text>
+<text x="34" y="76" font-size="8">1. FULLSTACK ENGINEER. TEN YEARS. DATABASE SCHEMA TO THE PIXEL A USER CLICKS.</text>
+<text x="34" y="94" font-size="8">2. SHIPS WEB, MOBILE, DESKTOP AND AI SYSTEMS. PREFERS THE OFFLINE, SELF-HOSTED ROUTE.</text>
+<text x="34" y="112" font-size="8">3. IF A SYSTEM CANNOT FAIL CLOSED, IT IS NOT FINISHED.</text>
+<text x="34" y="150" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="16" fill="#9fd2e8">I keep the instruments true:</text>
+<text x="34" y="172" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="16" fill="#9fd2e8">the dial remembers what the hand forgets,</text>
+<text x="34" y="194" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="16" fill="#9fd2e8">and every gear I ship still turns at dawn.</text>
+<text x="420" y="150" font-size="8" fill-opacity="0.8">4. PAKISTAN · UTC+5:30. WORKS REMOTE.</text>
+<text x="420" y="168" font-size="8" fill-opacity="0.8">5. PREFERS SHORT DIFFS. WILL REFACTOR YOUR 800-LINE COMPONENT ON REQUEST.</text>
+<text x="420" y="186" font-size="8" fill-opacity="0.8">6. REACH: ALI.POLYMATH.DEV@GMAIL.COM ◇ LINKEDIN ◇ ALIZULFIQARMALIK.VERCEL.APP</text>
+<text x="420" y="204" font-size="8" fill-opacity="0.8">7. THIS SHEET SUPERSEDES ALL PREVIOUS REVISIONS.<tspan>
+  <animate attributeName="fill-opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+</tspan>▍</text>
+<line x1="34" y1="118" x2="300" y2="118" stroke="#9fd2e8" stroke-width="0.8" stroke-dasharray="4 3" stroke-dashoffset="266"><animate attributeName="stroke-dashoffset" from="266" to="0" dur="2s" repeatCount="1" fill="freeze"/></line>
+
+  <!-- title block -->
+  <g>
+    <rect x="870" y="182" width="210" height="38" fill="none" stroke="#dceaf5" stroke-width="0.8"/>
+    <line x1="870" y1="196" x2="1080" y2="196" stroke="#dceaf5" stroke-width="0.5" stroke-opacity="0.5"/>
+    <line x1="980" y1="196" x2="980" y2="220" stroke="#dceaf5" stroke-width="0.5" stroke-opacity="0.5"/>
+    <text x="876" y="192" font-size="10" letter-spacing="3" font-family="Georgia,'Times New Roman',serif">ALI MALIK</text>
+    <text x="876" y="214" font-size="7" letter-spacing="1.5" fill="#9fd2e8">FULLSTACK ENGINEER</text>
+    <text x="986" y="208" font-size="7" letter-spacing="1">DWG AM-NTS</text>
+    <text x="986" y="216" font-size="7" letter-spacing="1">SHEET 08</text>
+  </g>
+</g></svg>
