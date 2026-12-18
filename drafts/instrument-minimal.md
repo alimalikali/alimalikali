@@ -1,0 +1,5 @@
+- Works: huge negative space left of the dial; serif name at 76px anchors the page, dial sits in the right third.
+- Works: TypeScript 86.4% arc reads as a deliberate brass sweep, not an accident - honest to the data.
+- Works: rete (offset circles + alidade line + pin) spins at 240s - slow enough to feel like a clock, not a spinner.
+- Borrow: sector labels - only the top language gets a full label, the rest collapse to one patina line.
+- Watch: HTML label right-aligned at 852 sits close to the dial edge; check at small render sizes.

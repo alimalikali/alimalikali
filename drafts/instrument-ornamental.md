@@ -1,0 +1,6 @@
+- Works: limb band reads as real metalwork — laceA/laceB pairs alternate 12x and interlace via rotated <use>, cheap bytes, dense look.
+- Works: rete spins at 180s; 3-point star lattice + drops give motion without noise; pivot boss anchors the eye.
+- Works: petals encoded by length and opacity together (TS longest, solid brass; Rust short, solid) so share reads even when small.
+- Weak: petal fan is only 6 wedges; angles are eyeballed, not proportional (TS should dominate the half-circle).
+- Weak: right column typography is plain; data numerals deserve a small engraved cartouche frame.
+- Borrow: brass hairline (0.4-0.9) hierarchy + patina dash rings for texture; keep text out of the dial, let the instrument own it.

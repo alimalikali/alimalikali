@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Astrolabe of Ali Malik</title>
+<desc id="dsc">An engraved astrolabe built from GitHub data: 30 repositories, 2 followers, 1 star, languages by byte share.</desc>
+<style>
+  text{font-family:ui-monospace,Menlo,Consolas,monospace}
+  .disp{font-family:Georgia,serif}
+  .cap{font-size:9.5px}
+</style>
+<defs>
+  <clipPath id="limb"><circle cx="600" cy="210" r="170"/></clipPath>
+  <clipPath id="plate"><circle cx="600" cy="210" r="120"/></clipPath>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+    <line x1="0" y1="0" x2="0" y2="7" stroke="#3f6f5f" stroke-width="0.55"/>
+  </pattern>
+  <g id="star">
+    <circle r="2.6" fill="none" stroke="#f2ead6" stroke-width="0.7"/>
+    <path d="M0 -4.6L1.2 -1.2L4.6 0L1.2 1.2L0 4.6L-1.2 1.2L-4.6 0L-1.2 -1.2Z" fill="#c9a24b" opacity=".8"/>
+  </g>
+</defs>
+
+<rect width="1200" height="420" fill="#0d1b1e"/>
+
+<!-- engraved frame -->
+<rect x="12" y="12" width="1176" height="396" fill="none" stroke="#c9a24b" stroke-width="1.1" opacity=".85"/>
+<rect x="18" y="18" width="1164" height="384" fill="none" stroke="#c9a24b" stroke-width="0.5" opacity=".5"/>
+<path d="M12 40V12H40M1160 12H1188V40M1188 380V408H1160M40 408H12V380" fill="none" stroke="#c9a24b" stroke-width="1.6"/>
+<path d="M18 34V18H34M1166 18H1182V34M1182 386V402H1166M34 402H18V386" fill="none" stroke="#c9a24b" stroke-width="0.6" opacity=".6"/>
+
+<!-- left cartouche -->
+<text x="48" y="108" class="disp" font-size="46" fill="#f2ead6" letter-spacing="10">ALI</text>
+<text x="48" y="156" class="disp" font-size="46" fill="#f2ead6" letter-spacing="10">MALIK</text>
+<text x="48" y="182" class="cap" fill="#f2ead6" opacity=".6" letter-spacing="2.6">ALIMALIKALI · GITHUB · MMXXII</text>
+<path d="M48 198H396" stroke="#c9a24b" stroke-width="0.8"/>
+<path d="M222 194.5L226 198L222 201.5L218 198Z" fill="#c9a24b"/>
+<text x="48" y="226" class="disp" font-size="27" fill="#c9a24b" letter-spacing="3">XXX</text>
+<text x="48" y="242" class="cap" fill="#f2ead6" opacity=".55" letter-spacing="2">REPOSITORIA</text>
+<text x="170" y="226" class="disp" font-size="27" fill="#c9a24b" letter-spacing="3">II</text>
+<text x="170" y="242" class="cap" fill="#f2ead6" opacity=".55" letter-spacing="2">SECTATORES</text>
+<text x="292" y="226" class="disp" font-size="27" fill="#c9a24b" letter-spacing="3">I</text>
+<text x="292" y="242" class="cap" fill="#f2ead6" opacity=".55" letter-spacing="2">STELLA</text>
+<path d="M48 262H396" stroke="#c9a24b" stroke-width="0.8"/>
+<path d="M222 258.5L226 262L222 265.5L218 262Z" fill="#c9a24b"/>
+<text x="48" y="286" class="cap" fill="#f2ead6" opacity=".55" letter-spacing="2.2">ANNO MMXXII IN TABVLAM RELATVS</text>
+<text x="48" y="302" class="cap" fill="#f2ead6" opacity=".55" letter-spacing="2.2">LINGVA PRIMA · TYPESCRIPT</text>
+<text x="48" y="352" class="cap" fill="#c9a24b" letter-spacing="5">GITHUB · MMXXVI</text>
+<path d="M48 362H180" stroke="#c9a24b" stroke-width="0.6" opacity=".7"/>
+
+<!-- right legend -->
+<text x="808" y="104" class="cap" fill="#c9a24b" letter-spacing="3">LINGVAE · EX BYTIS</text>
+<path d="M808 114H1150" stroke="#c9a24b" stroke-width="0.8"/>
+<text x="808" y="140" class="cap" fill="#f2ead6" opacity=".85" letter-spacing="1.6">TYPESCRIPT</text><text x="1150" y="140" text-anchor="end" class="cap" fill="#c9a24b">86.7%</text><path d="M808 146H1068.0" stroke="#c9a24b" stroke-width="1.4" opacity=".7"/><path d="M808 146H1108" stroke="#3f6f5f" stroke-width="0.6" opacity=".5"/>
+<text x="808" y="166" class="cap" fill="#f2ead6" opacity=".85" letter-spacing="1.6">HTML</text><text x="1150" y="166" text-anchor="end" class="cap" fill="#c9a24b">7.8%</text><path d="M808 172H831.4" stroke="#c9a24b" stroke-width="1.4" opacity=".7"/><path d="M808 172H1108" stroke="#3f6f5f" stroke-width="0.6" opacity=".5"/>
+<text x="808" y="192" class="cap" fill="#f2ead6" opacity=".85" letter-spacing="1.6">JAVASCRIPT</text><text x="1150" y="192" text-anchor="end" class="cap" fill="#c9a24b">2.6%</text><path d="M808 198H815.7" stroke="#c9a24b" stroke-width="1.4" opacity=".7"/><path d="M808 198H1108" stroke="#3f6f5f" stroke-width="0.6" opacity=".5"/>
+<text x="808" y="218" class="cap" fill="#f2ead6" opacity=".85" letter-spacing="1.6">RUST</text><text x="1150" y="218" text-anchor="end" class="cap" fill="#c9a24b">2.0%</text><path d="M808 224H814.0" stroke="#c9a24b" stroke-width="1.4" opacity=".7"/><path d="M808 224H1108" stroke="#3f6f5f" stroke-width="0.6" opacity=".5"/>
+<text x="808" y="244" class="cap" fill="#f2ead6" opacity=".85" letter-spacing="1.6">PYTHON</text><text x="1150" y="244" text-anchor="end" class="cap" fill="#c9a24b">0.7%</text><path d="M808 250H810.1" stroke="#c9a24b" stroke-width="1.4" opacity=".7"/><path d="M808 250H1108" stroke="#3f6f5f" stroke-width="0.6" opacity=".5"/>
+<text x="808" y="270" class="cap" fill="#f2ead6" opacity=".85" letter-spacing="1.6">CSS</text><text x="1150" y="270" text-anchor="end" class="cap" fill="#c9a24b">0.3%</text><path d="M808 276H810.0" stroke="#c9a24b" stroke-width="1.4" opacity=".7"/><path d="M808 276H1108" stroke="#3f6f5f" stroke-width="0.6" opacity=".5"/>
+<path d="M808 300H1150" stroke="#c9a24b" stroke-width="0.8"/>
+<text x="808" y="320" class="cap" fill="#f2ead6" opacity=".55" letter-spacing="2">XXXVIII · II MB IN TOTVM</text>
+<text x="808" y="352" class="cap" fill="#c9a24b" letter-spacing="3">EX DATIS PVBLICIS</text>
+<path d="M808 362H990" stroke="#c9a24b" stroke-width="0.6" opacity=".7"/>
+
+<!-- ================= ASTROLABE ================= -->
+<g fill="none" stroke-linecap="round">
+  <g clip-path="url(#limb)" opacity=".5">
+    <path d="M574.0 42.0H626.0M551.7 47.0H648.3M537.3 52.0H662.7M525.9 57.0H674.1M516.4 62.0H683.6M508.1 67.0H691.9M500.7 72.0H699.3M494.1 77.0H705.9M488.1 82.0H711.9M482.7 87.0H717.3M477.6 92.0H722.4M473.0 97.0H727.0M468.7 102.0H731.3M464.8 107.0H735.2M461.1 112.0H738.9M457.7 117.0H742.3M454.5 122.0H745.5M451.6 127.0H748.4M449.0 132.0H751.0M446.5 137.0H753.5M444.2 142.0H755.8M442.1 147.0H757.9M440.2 152.0H759.8M438.5 157.0H761.5M436.9 162.0H763.1M435.5 167.0H764.5M434.3 172.0H765.7M433.2 177.0H766.8M432.3 182.0H767.7M431.6 187.0H768.4M431.0 192.0H769.0M430.5 197.0H769.5M430.2 202.0H769.8M430.0 207.0H770.0M430.0 212.0H770.0M430.1 217.0H769.9M430.4 222.0H769.6M430.9 227.0H769.1M431.4 232.0H768.6M432.2 237.0H767.8M433.0 242.0H767.0M434.1 247.0H765.9M435.3 252.0H764.7M436.6 257.0H763.4M438.1 262.0H761.9M439.8 267.0H760.2M441.7 272.0H758.3M443.8 277.0H756.2M446.0 282.0H754.0M448.4 287.0H751.6M451.1 292.0H748.9M453.9 297.0H746.1M457.0 302.0H743.0M460.4 307.0H739.6M464.0 312.0H736.0M467.9 317.0H732.1M472.1 322.0H727.9M476.7 327.0H723.3M481.6 332.0H718.4M487.0 337.0H713.0M492.9 342.0H707.1M499.3 347.0H700.7M506.5 352.0H693.5M514.6 357.0H685.4M523.9 362.0H676.1M534.8 367.0H665.2M548.5 372.0H651.5M568.2 377.0H631.8" stroke="#3f6f5f" stroke-width="0.35"/>
+  </g>
+  <circle cx="600" cy="210" r="170" stroke="#c9a24b" stroke-width="1.6"/>
+  <circle cx="600" cy="210" r="168" stroke="#c9a24b" stroke-width="0.5" opacity=".7"/>
+  <circle cx="600" cy="210" r="158" stroke="#c9a24b" stroke-width="1"/>
+  <circle cx="600" cy="210" r="154" stroke="#c9a24b" stroke-width="0.4" opacity=".6"/>
+  <path d="M600.0 40.0L600.0 46.0M614.8 40.6L614.3 46.6M629.5 42.6L628.5 48.5M644.0 45.8L642.4 51.6M658.1 50.3L656.1 55.9M671.8 55.9L669.3 61.4M685.0 62.8L682.0 68.0M697.5 70.7L694.1 75.7M709.3 79.8L705.4 84.4M720.2 89.8L716.0 94.0M730.2 100.7L725.6 104.6M739.3 112.5L734.3 115.9M747.2 125.0L742.0 128.0M754.1 138.2L748.6 140.7M759.7 151.9L754.1 153.9M764.2 166.0L758.4 167.6M767.4 180.5L761.5 181.5M769.4 195.2L763.4 195.7M770.0 210.0L764.0 210.0M769.4 224.8L763.4 224.3M767.4 239.5L761.5 238.5M764.2 254.0L758.4 252.4M759.7 268.1L754.1 266.1M754.1 281.8L748.6 279.3M747.2 295.0L742.0 292.0M739.3 307.5L734.3 304.1M730.2 319.3L725.6 315.4M720.2 330.2L716.0 326.0M709.3 340.2L705.4 335.6M697.5 349.3L694.1 344.3M685.0 357.2L682.0 352.0M671.8 364.1L669.3 358.6M658.1 369.7L656.1 364.1M644.0 374.2L642.4 368.4M629.5 377.4L628.5 371.5M614.8 379.4L614.3 373.4M600.0 380.0L600.0 374.0M585.2 379.4L585.7 373.4M570.5 377.4L571.5 371.5M556.0 374.2L557.6 368.4M541.9 369.7L543.9 364.1M528.2 364.1L530.7 358.6M515.0 357.2L518.0 352.0M502.5 349.3L505.9 344.3M490.7 340.2L494.6 335.6M479.8 330.2L484.0 326.0M469.8 319.3L474.4 315.4M460.7 307.5L465.7 304.1M452.8 295.0L458.0 292.0M445.9 281.8L451.4 279.3M440.3 268.1L445.9 266.1M435.8 254.0L441.6 252.4M432.6 239.5L438.5 238.5M430.6 224.8L436.6 224.3M430.0 210.0L436.0 210.0M430.6 195.2L436.6 195.7M432.6 180.5L438.5 181.5M435.8 166.0L441.6 167.6M440.3 151.9L445.9 153.9M445.9 138.2L451.4 140.7M452.8 125.0L458.0 128.0M460.7 112.5L465.7 115.9M469.8 100.7L474.4 104.6M479.8 89.8L484.0 94.0M490.7 79.8L494.6 84.4M502.5 70.7L505.9 75.7M515.0 62.8L518.0 68.0M528.2 55.9L530.7 61.4M541.9 50.3L543.9 55.9M556.0 45.8L557.6 51.6M570.5 42.6L571.5 48.5M585.2 40.6L585.7 46.6" stroke="#c9a24b" stroke-width="0.5" opacity=".8"/>
+  <path d="M600.0 40.0L600.0 52.0M629.5 42.6L627.4 54.4M658.1 50.3L654.0 61.5M685.0 62.8L679.0 73.2M709.3 79.8L701.6 89.0M730.2 100.7L721.0 108.4M747.2 125.0L736.8 131.0M759.7 151.9L748.5 156.0M767.4 180.5L755.6 182.6M770.0 210.0L758.0 210.0M767.4 239.5L755.6 237.4M759.7 268.1L748.5 264.0M747.2 295.0L736.8 289.0M730.2 319.3L721.0 311.6M709.3 340.2L701.6 331.0M685.0 357.2L679.0 346.8M658.1 369.7L654.0 358.5M629.5 377.4L627.4 365.6M600.0 380.0L600.0 368.0M570.5 377.4L572.6 365.6M541.9 369.7L546.0 358.5M515.0 357.2L521.0 346.8M490.7 340.2L498.4 331.0M469.8 319.3L479.0 311.6M452.8 295.0L463.2 289.0M440.3 268.1L451.5 264.0M432.6 239.5L444.4 237.4M430.0 210.0L442.0 210.0M432.6 180.5L444.4 182.6M440.3 151.9L451.5 156.0M452.8 125.0L463.2 131.0M469.8 100.7L479.0 108.4M490.7 79.8L498.4 89.0M515.0 62.8L521.0 73.2M541.9 50.3L546.0 61.5M570.5 42.6L572.6 54.4" stroke="#c9a24b" stroke-width="0.9"/>
+  <g class="cap" font-size="8" fill="#f2ead6" opacity=".65" text-anchor="middle">
+    <text x="600.0" y="66.8">0</text>
+    <text x="673.0" y="86.4">30</text>
+    <text x="726.4" y="139.8">60</text>
+    <text x="746.0" y="212.8">90</text>
+    <text x="726.4" y="285.8">120</text>
+    <text x="673.0" y="339.2">150</text>
+    <text x="600.0" y="358.8">180</text>
+    <text x="527.0" y="339.2">210</text>
+    <text x="473.6" y="285.8">240</text>
+    <text x="454.0" y="212.8">270</text>
+    <text x="473.6" y="139.8">300</text>
+    <text x="527.0" y="86.4">330</text>
+  </g>
+  <circle cx="600" cy="210" r="137" stroke="#c9a24b" stroke-width="0.8"/>
+  <circle cx="600" cy="210" r="133" stroke="#3f6f5f" stroke-width="2" stroke-dasharray="1 4" opacity=".9"/>
+  <circle cx="600" cy="210" r="126" stroke="#c9a24b" stroke-width="0.5" opacity=".7"/>
+
+  <!-- inner plate with language sectors -->
+  <circle cx="600" cy="210" r="120" fill="#0d1b1e" stroke="#c9a24b" stroke-width="1.2"/>
+  <g clip-path="url(#plate)" opacity=".4">
+    <rect x="480" y="90" width="240" height="240" fill="url(#hatch)"/>
+  </g>
+  <circle cx="600" cy="210" r="120" stroke="#3f6f5f" stroke-width="0.5" opacity=".8"/>
+  <circle cx="600" cy="210" r="96" stroke="#c9a24b" stroke-width="0.8"/>
+  <circle cx="600" cy="210" r="64" stroke="#c9a24b" stroke-width="0.8"/>
+  <circle cx="600" cy="210" r="62" stroke="#c9a24b" stroke-width="0.4" opacity=".6"/>
+  <g fill="#c9a24b" stroke="none">
+    <path d="M504.0 209.0A96 96 0 1 1 536.6 282.0L557.7 258.0A64 64 0 1 0 536.0 209.3Z" fill-opacity=".85"/>
+    <path d="M535.1 280.7A96 96 0 0 1 510.1 243.8L540.1 232.5A64 64 0 0 0 556.7 257.1Z" fill-opacity=".6"/>
+    <path d="M509.4 241.9A96 96 0 0 1 505.9 229.0L537.3 222.7A64 64 0 0 0 539.6 231.2Z" fill-opacity=".45"/>
+    <path d="M505.5 227.0A96 96 0 0 1 504.3 217.0L536.2 214.7A64 64 0 0 0 537.0 221.3Z" fill-opacity=".35"/>
+    <path d="M504.1 215.0A96 96 0 0 1 504.0 212.9L536.0 211.9A64 64 0 0 0 536.1 213.3Z" fill-opacity=".28"/>
+    <path d="M504.0 210.8A96 96 0 0 1 504.0 211.0L536.0 210.6A64 64 0 0 0 536.0 210.6Z" fill-opacity=".22"/>
+  </g>
+  <path d="M536.0 210.0L504.0 210.0M557.2 257.6L535.8 281.4M539.9 231.9L509.8 242.8M537.1 222.0L505.7 228.0M536.1 214.0L504.2 216.0M536.0 211.2L504.0 211.9" stroke="#0d1b1e" stroke-width="1.2"/>
+  <circle cx="600" cy="210" r="80" stroke="#f2ead6" stroke-width="0.35" stroke-dasharray="0.6 5" opacity=".5"/>
+
+  <!-- center hub -->
+  <circle cx="600" cy="210" r="30" fill="#0d1b1e" stroke="#c9a24b" stroke-width="1"/>
+  <circle cx="600" cy="210" r="25" stroke="#c9a24b" stroke-width="0.5" stroke-dasharray="1 3"/>
+  <path d="M600 186V234M576 210H624" stroke="#c9a24b" stroke-width="0.4" opacity=".6"/>
+  <circle cx="600" cy="210" r="10" stroke="#c9a24b" stroke-width="0.8"/>
+  <circle cx="600" cy="210" r="3.5" fill="#c9a24b"/>
+
+  <!-- rete : rotating star map -->
+  <g id="rete" stroke="#f2ead6" stroke-width="0.7" fill="none" opacity=".95">
+    <animateTransform attributeName="transform" type="rotate" from="0 600 210" to="360 600 210" dur="120s" repeatCount="indefinite"/>
+    <circle cx="618" cy="210" r="86" stroke="#f2ead6" stroke-width="0.6" opacity=".75"/>
+    <circle cx="618" cy="210" r="86" stroke="#c9a24b" stroke-width="0.5" stroke-dasharray="1 7"/>
+    <circle cx="618" cy="210" r="82" stroke="#3f6f5f" stroke-width="0.4" opacity=".9"/>
+    <path d="M606.8 189.1L634.6 103.5M620.1 201.1L695.0 167.7M617.3 223.5L685.1 276.5M593.9 231.1L569.7 315.7M578.2 213.1L499.0 224.2M585.3 193.7L529.1 131.2" stroke="#c9a24b" stroke-width="0.7" opacity=".9"/>
+    <use href="#star" x="634.6" y="103.5"/>
+    <use href="#star" x="695.0" y="167.7"/>
+    <use href="#star" x="685.1" y="276.5"/>
+    <use href="#star" x="569.7" y="315.7"/>
+    <use href="#star" x="499.0" y="224.2"/>
+    <use href="#star" x="529.1" y="131.2"/>
+    <path d="M600 210L600 96" stroke="#f2ead6" stroke-width="0.5" opacity=".8"/>
+    <path d="M600 210L648.0 293.1" stroke="#f2ead6" stroke-width="0.4" opacity=".6"/>
+    <path d="M596 104L600 92L604 104Z" fill="#c9a24b" stroke="none"/>
+    <circle cx="600" cy="210" r="6.5" stroke="#f2ead6" stroke-width="0.8"/>
+    <circle cx="600" cy="210" r="13" stroke="#f2ead6" stroke-width="0.3" opacity=".6"/>
+  </g>
+</g>
+</svg>

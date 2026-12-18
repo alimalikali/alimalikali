@@ -1,73 +1,30 @@
 <div align="center">
 
-<img src="assets/geo/hero.svg" width="100%" alt="Ali Malik · fullstack engineer" />
+<img src="assets/instrument/hero.svg" width="100%" alt="Astrolabe instrument engraved with Ali Malik's GitHub data: 30 repos, 4 years, language petals sized by code share" />
 
 </div>
 
-<div align="center">
+<p align="center">
+  <a href="https://alizulfiqarmalik.vercel.app/"><img src="https://img.shields.io/badge/portfolio-alizulfiqarmalik.vercel.app-c9a24b?style=for-the-badge&logo=vercel&logoColor=0d1b1e&labelColor=0d1b1e" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/alizulfiqarmalik"><img src="https://img.shields.io/badge/linkedin-alizulfiqarmalik-c9a24b?style=for-the-badge&logo=linkedin&logoColor=0d1b1e&labelColor=0d1b1e" alt="LinkedIn" /></a>
+  <a href="mailto:ali.polymath.dev@gmail.com"><img src="https://img.shields.io/badge/email-ali.polymath.dev@gmail.com-c9a24b?style=for-the-badge&logo=gmail&logoColor=0d1b1e&labelColor=0d1b1e" alt="Email" /></a>
+  <a href="https://github.com/alimalikali?tab=repositories"><img src="https://img.shields.io/badge/repos-all-3f6f5f?style=for-the-badge&logo=github&logoColor=f2ead6&labelColor=0d1b1e" alt="All repositories" /></a>
+</p>
 
-<img src="assets/geo/years.svg" width="100%" alt="10+ years · fullstack engineer shipping production web, mobile, desktop and AI systems" />
+## Codex
 
-</div>
-
-<div align="center">
-
-<a href="https://alizulfiqarmalik.vercel.app/"><img src="assets/geo/buttons.svg" width="100%" alt="Portfolio, email, LinkedIn, all repos" /></a>
-
-</div>
-
-<div align="center">
-
-<img src="assets/geo/location.svg" width="100%" alt="Based in Pakistan · PKT UTC+5 · open to remote" />
-
-</div>
-
-<div align="center">
-
-<img src="assets/geo/section-01.svg" width="100%" alt="01 · Stack" />
-
-</div>
-
-<div align="center">
-
-<img src="assets/geo/stack.svg" width="96%" alt="Stack: frontend React/Next.js/TypeScript/Tailwind, backend Node.js/Python/PostgreSQL/Redis/Rust, mobile React Native/Expo/Electron, tooling Git/Docker/Linux/Claude Code" />
-
-</div>
-
-<div align="center">
-
-<img src="assets/geo/section-02.svg" width="100%" alt="02 · Showcase" />
-
-</div>
-
-<table align="center" border="0" cellspacing="10" cellpadding="0">
-<tr>
-<td><a href="https://github.com/alimalikali/pup-portman"><img src="assets/geo/show-01.svg" alt="pup-portman: find and kill processes on any port" /></a></td>
-<td><a href="https://github.com/alimalikali/create-claude-setup"><img src="assets/geo/show-02.svg" alt="create-claude-setup: production-grade .claude/ into any repo" /></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/alimalikali/pup-prompt-engineering-toolkit"><img src="assets/geo/show-03.svg" alt="pup-prompt-engineering-toolkit: structured prompts for every major model" /></a></td>
-<td><a href="https://github.com/alimalikali/paraglide"><img src="assets/geo/show-04.svg" alt="paraglide: screen agent for Linux X11" /></a></td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="assets/geo/seal.svg" alt="Calligraphic seal: Ali Malik" />
-
-</div>
-
-<div align="center">
-
-<img src="assets/geo/divider.svg" width="100%" alt="" />
-
-</div>
+| Project | What it does | Stack |
+|---|---|---|
+| [pup-portman](https://github.com/alimalikali/pup-portman) | Find and kill processes on any port. Zero dependencies. | JavaScript |
+| [create-claude-setup](https://github.com/alimalikali/create-claude-setup) | Scaffold a production-grade `.claude/` directory into any repo. | JavaScript |
+| [pup-prompt-engineering-toolkit](https://github.com/alimalikali/pup-prompt-engineering-toolkit) | Structured prompts (Markdown/JSON/XML/plaintext) for Cursor, Copilot, Claude, ChatGPT. | TypeScript |
+| [paraglide](https://github.com/alimalikali/paraglide) | A screen agent for Linux (X11). | Rust |
 
 ## Numbers
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alimalikali&show_icons=true&include_all_commits=true&count_private=true&bg_color=f6efe0&title_color=c2502a&text_color=211d16&icon_color=1f4f4a&hide_border=true" height="165" alt="Ali's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimalikali&layout=compact&langs_count=8&bg_color=f6efe0&title_color=c2502a&text_color=211d16&hide_border=true" height="165" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=alimalikali&show_icons=true&include_all_commits=true&count_private=true&bg_color=0d1b1e&title_color=c9a24b&text_color=f2ead6&icon_color=3f6f5f&hide_border=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimalikali&layout=compact&langs_count=8&bg_color=0d1b1e&title_color=c9a24b&text_color=f2ead6&hide_border=true" height="165" alt="Most used languages" />
 </p>
 
 ## Contributions
@@ -78,8 +35,6 @@
 
 <div align="center">
 
-<img src="assets/geo/divider.svg" width="100%" alt="" />
-
-<img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=c2502a&style=flat-square" alt="Profile visitors" />
+<img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=c9a24b&style=flat-square" alt="Profile visitors" />
 
 </div>
