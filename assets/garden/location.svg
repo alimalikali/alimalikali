@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Rooted in Pakistan, UTC+5, open to remote"><rect width="1200" height="200" fill="#f6f1e4"/><rect x="16" y="16" width="1168" height="168" fill="none" stroke="#243528" stroke-width="2"/><rect x="22" y="22" width="1156" height="156" fill="none" stroke="#243528" stroke-width="0.8" opacity="0.5"/>
+<g transform="translate(60 110)">
+  <circle cx="30" cy="0" r="26" fill="none" stroke="#3f7d4e" stroke-width="5"/>
+  <circle cx="30" cy="-6" r="9" fill="#b23a4d"/>
+  <path d="M30 24 l0 18" stroke="#b23a4d" stroke-width="6"/>
+</g>
+<text x="150" y="92" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="15" letter-spacing="4" fill="#3f7d4e">ROOTED IN</text>
+<text x="150" y="140" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="600" fill="#243528">Pakistan</text>
+<g transform="translate(920 60)">
+  <rect x="0" y="20" width="220" height="52" rx="8" fill="#243528"/>
+  <text x="110" y="43" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#c9a24b">PKT · UTC+5</text>
+  <text x="110" y="62" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="14" fill="#f6f1e4">OPEN TO REMOTE</text>
+</g>
+<path transform="translate(880 120) rotate(-120)" d="M0 0 Q 10.0 -6.4 20.0 0 Q 10.0 6.4 0 0 Z" fill="#3f7d4e" stroke="#243528" stroke-width="1"/>
+<path transform="translate(1160 110) rotate(-60)" d="M0 0 Q 10.0 -6.4 20.0 0 Q 10.0 6.4 0 0 Z" fill="#3f7d4e" stroke="#243528" stroke-width="1"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="02 Work"><rect width="1200" height="100" fill="#f6f1e4"/>
+<circle cx="80" cy="50" r="30" fill="#b23a4d" stroke="#243528" stroke-width="2"/>
+<text x="80" y="58" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="22" font-weight="700" fill="#f6f1e4">02</text>
+<text x="130" y="64" font-family="Georgia,'Times New Roman',serif" font-size="44" font-weight="600" letter-spacing="2" fill="#243528">Work</text>
+<path transform="translate(360 50) rotate(-20)" d="M0 0 Q 9.0 -5.8 18.0 0 Q 9.0 5.8 0 0 Z" fill="#3f7d4e" stroke="#243528" stroke-width="1"/>
+<path transform="translate(380 50) rotate(160)" d="M0 0 Q 9.0 -5.8 18.0 0 Q 9.0 5.8 0 0 Z" fill="#3f7d4e" stroke="#243528" stroke-width="1"/>
+</svg>
