@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=ALI%20MALIK&fontSize=70&fontAlignY=30&desc=fullstack%20engineer%20%C2%B7%20builds%20it%2C%20ships%20it%2C%20then%20tries%20to%20break%20it&descAlignY=52&descSize=17" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0e14,50:4a3517,100:e8a33d&height=220&section=header&text=ALI%20MALIK&fontSize=70&fontAlignY=30&fontColor=e8e3da&desc=fullstack%20engineer%20%C2%B7%20builds%20it%2C%20ships%20it%2C%20then%20tries%20to%20break%20it&descAlignY=52&descSize=17" width="100%" alt="header" />
 
 </div>
 
@@ -41,12 +41,12 @@ Main lanes: TypeScript everywhere, Python for ML/vision, Rust when a CLI has to 
 ## II. Featured Cuts
 
 <p align="center">
-  <a href="https://github.com/alimalikali/Viral-Shorts-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=Viral-Shorts-AI&theme=tokyonight&hide_border=true" alt="Viral-Shorts-AI" /></a>
-  <a href="https://github.com/alimalikali/pup_dev"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=pup_dev&theme=tokyonight&hide_border=true" alt="pup_dev" /></a>
+  <a href="https://github.com/alimalikali/MCPClinic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=MCPClinic&theme=tokyonight&hide_border=true" alt="MCPClinic" /></a>
+  <a href="https://github.com/alimalikali/IntentLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=IntentLedger&theme=tokyonight&hide_border=true" alt="IntentLedger" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/alimalikali/paraglide"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=paraglide&theme=tokyonight&hide_border=true" alt="paraglide" /></a>
   <a href="https://github.com/alimalikali/pup-portman"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=pup-portman&theme=tokyonight&hide_border=true" alt="pup-portman" /></a>
+  <a href="https://github.com/alimalikali/Ledgerly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=Ledgerly&theme=tokyonight&hide_border=true" alt="Ledgerly" /></a>
 </p>
 
 ## III. The Numbers
@@ -82,7 +82,7 @@ No sequel planned. This profile is a single release, updated in place.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e8a33d,100:0b0e14&height=120&section=footer" width="100%" alt="footer" />
 
 <img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=3FB950&style=flat-square" alt="visitors" />
 
