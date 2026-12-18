@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Calligraphic seal"><rect width="200" height="200" fill="#f6efe0"/>
+<circle cx="100" cy="100" r="78" fill="none" stroke="#c2502a" stroke-width="2"/>
+<circle cx="100" cy="100" r="70" fill="none" stroke="#211d16" stroke-width="0.8"/>
+<polygon points="158.0,100.0 122.6,122.6 100.0,158.0 77.4,122.6 42.0,100.0 77.4,77.4 100.0,42.0 122.6,77.4" fill="none" stroke="#c2502a" stroke-width="1.2"/>
+<polygon points="146.0,100.0 117.9,117.9 100.0,146.0 82.1,117.9 54.0,100.0 82.1,82.1 100.0,54.0 117.9,82.1" fill="none" stroke="#211d16" stroke-width="0.8"/>
+<text x="100" y="96" text-anchor="middle" font-family="'Noto Naskh Arabic','Amiri','Scheherazade New',serif" font-size="30" fill="#211d16">علي</text>
+<text x="100" y="130" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="10" letter-spacing="2" fill="#c2502a">MALIK</text>
+</svg>

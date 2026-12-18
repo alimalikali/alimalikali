@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 280" width="420" height="280" role="img" aria-label="paraglide: Screen agent for Linux (X11).">
+<rect width="420" height="280" fill="#f6efe0"/>
+<rect x="6" y="6" width="408" height="268" fill="none" stroke="#211d16" stroke-width="2"/>
+<rect x="12" y="12" width="396" height="256" fill="none" stroke="#211d16" stroke-width="0.6" opacity="0.5"/>
+<text x="30" y="44" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#7a7264">NO. 04 · AGENT</text>
+<rect x="300" y="24" width="90" height="24" fill="#211d16"/>
+<text x="345" y="41" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" letter-spacing="2" fill="#c9a24b">PRIVATE</text>
+<path d="M 150 146 L 150 96.1 A 76.8 76.8 0 0 1 210.0 60.0 A 76.8 76.8 0 0 1 270 96.1 L 270 146 Z" fill="none" stroke="#c2502a" stroke-width="1.6"/>
+<circle cx="210" cy="104" r="17.9" fill="none" stroke="#211d16" stroke-width="1"/><polygon points="226.0,104.0 216.2,110.2 210.0,120.0 203.8,110.2 194.0,104.0 203.8,97.8 210.0,88.0 216.2,97.8" fill="#c2502a" /><polygon points="217.0,111.0 203.0,111.0 203.0,97.0 217.0,97.0" fill="none" stroke="#f6efe0" stroke-width="1"/><circle cx="210" cy="104" r="3.5" fill="#c9a24b" stroke="#211d16" stroke-width="0.8"/><circle cx="222.5" cy="104.0" r="1.1" fill="#c9a24b"/><circle cx="218.8" cy="112.8" r="1.1" fill="#c9a24b"/><circle cx="210.0" cy="116.5" r="1.1" fill="#c9a24b"/><circle cx="201.2" cy="112.8" r="1.1" fill="#c9a24b"/><circle cx="197.5" cy="104.0" r="1.1" fill="#c9a24b"/><circle cx="201.2" cy="95.2" r="1.1" fill="#c9a24b"/><circle cx="210.0" cy="91.5" r="1.1" fill="#c9a24b"/><circle cx="218.8" cy="95.2" r="1.1" fill="#c9a24b"/>
+<text x="30" y="146" font-family="Georgia,'Times New Roman',serif" font-size="28" font-weight="600" fill="#211d16">paraglide</text>
+<text x="30" y="178" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#7a7264">Screen agent for Linux (X11).</text>
+<g><rect x="30" y="220" width="44" height="24" fill="#f6efe0" stroke="#211d16" stroke-width="1.2"/><text x="52" y="236" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#211d16">Rust</text></g>
+</svg>

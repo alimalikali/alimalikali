@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 106" width="1200" height="106" role="img" aria-label="Portfolio, email, LinkedIn, all repos"><rect width="1200" height="106" fill="#f6efe0"/>
+<g font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="18" font-weight="700" letter-spacing="2">
+  <a href="https://alizulfiqarmalik.vercel.app/"><rect x="40" y="30" width="250" height="46" fill="#211d16"/><text x="165" y="59" text-anchor="middle" fill="#f6efe0">PORTFOLIO</text></a>
+  <a href="mailto:ali.polymath.dev@gmail.com"><rect x="310" y="30" width="250" height="46" fill="#c2502a" stroke="#211d16" stroke-width="2"/><text x="435" y="59" text-anchor="middle" fill="#f6efe0">EMAIL ME</text></a>
+  <a href="https://www.linkedin.com/in/alizulfiqarmalik"><rect x="580" y="30" width="250" height="46" fill="#1f4f4a"/><text x="705" y="59" text-anchor="middle" fill="#f6efe0">LINKEDIN</text></a>
+  <a href="https://github.com/alimalikali?tab=repositories"><rect x="850" y="30" width="250" height="46" fill="#c9a24b" stroke="#211d16" stroke-width="2"/><text x="975" y="59" text-anchor="middle" fill="#211d16">ALL REPOS</text></a>
+</g>
+</svg>
