@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ali Malik - Fullstack Engineer, neon cyberpunk profile banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0714"/>
+      <stop offset="0.62" stop-color="#0a0714"/>
+      <stop offset="0.78" stop-color="#1a0b2e"/>
+      <stop offset="1" stop-color="#2a0a3a"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2e88"/>
+      <stop offset="1" stop-color="#7b2ff7"/>
+    </linearGradient>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2e88" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00e5ff"/>
+      <stop offset="0.55" stop-color="#e8e6ff"/>
+      <stop offset="1" stop-color="#ff2e88"/>
+    </linearGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.28"/>
+    </pattern>
+    <filter id="glowMagenta" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowCyan" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <clipPath id="chipClip"><rect x="900" y="120" width="180" height="180" rx="18"/></clipPath>
+    <clipPath id="gridClip"><rect x="0" y="254" width="1200" height="166"/></clipPath>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="420" fill="url(#bgGrad)"/>
+
+  <!-- synthwave sun -->
+  <g opacity="0.9">
+    <circle cx="600" cy="300" r="120" fill="url(#sunGrad)" opacity="0.35" filter="url(#glowSoft)"/>
+    <circle cx="600" cy="300" r="70" fill="url(#sunGrad)" opacity="0.55"/>
+    <g fill="#0a0714">
+      <rect x="520" y="270" width="160" height="4"/>
+      <rect x="520" y="284" width="160" height="6"/>
+      <rect x="520" y="300" width="160" height="8"/>
+      <rect x="520" y="318" width="160" height="10"/>
+    </g>
+  </g>
+
+  <!-- horizon glow -->
+  <rect x="0" y="252" width="1200" height="3" fill="#ff2e88" filter="url(#glowMagenta)">
+
+  </rect>
+
+  <!-- receding perspective grid, scrolling -->
+  <g>
+    <g stroke="#00e5ff" stroke-width="1.2" opacity="0.55" fill="none">
+      <!-- vertical rays from vanishing point -->
+      <line x1="600" y1="255" x2="-260" y2="420"/>
+      <line x1="600" y1="255" x2="0" y2="420"/>
+      <line x1="600" y1="255" x2="200" y2="420"/>
+      <line x1="600" y1="255" x2="400" y2="420"/>
+      <line x1="600" y1="255" x2="600" y2="420"/>
+      <line x1="600" y1="255" x2="800" y2="420"/>
+      <line x1="600" y1="255" x2="1000" y2="420"/>
+      <line x1="600" y1="255" x2="1200" y2="420"/>
+      <line x1="600" y1="255" x2="1460" y2="420"/>
+    </g>
+    <!-- horizontal lines scrolling toward viewer -->
+    <g clip-path="url(#gridClip)">
+      <g fill="none" stroke="url(#gridFade)" stroke-width="1.4">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 50" dur="20s" repeatCount="indefinite"/>
+        <line x1="0" y1="258" x2="1200" y2="258"/>
+        <line x1="0" y1="268" x2="1200" y2="268"/>
+        <line x1="0" y1="281" x2="1200" y2="281"/>
+        <line x1="0" y1="298" x2="1200" y2="298"/>
+        <line x1="0" y1="320" x2="1200" y2="320"/>
+        <line x1="0" y1="348" x2="1200" y2="348"/>
+        <line x1="0" y1="383" x2="1200" y2="383"/>
+        <line x1="0" y1="425" x2="1200" y2="425"/>
+        <line x1="0" y1="475" x2="1200" y2="475"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- twinkling pixels -->
+  <g fill="#00e5ff">
+    <rect x="130" y="70" width="3" height="3"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.3s" repeatCount="indefinite"/></rect>
+    <rect x="340" y="120" width="2" height="2"><animate attributeName="opacity" values="1;0.1;1" dur="3.1s" repeatCount="indefinite"/></rect>
+    <rect x="820" y="60" width="3" height="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.7s" repeatCount="indefinite"/></rect>
+    <rect x="1060" y="330" width="2" height="2"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="2.8s" repeatCount="indefinite"/></rect>
+    <rect x="470" y="90" width="2" height="2"><animate attributeName="opacity" values="0.9;0.1;0.9" dur="4.2s" repeatCount="indefinite"/></rect>
+    <rect x="60" y="200" width="2" height="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></rect>
+    <rect x="1150" y="100" width="3" height="3"><animate attributeName="opacity" values="1;0.2;1" dur="3.6s" repeatCount="indefinite"/></rect>
+  </g>
+  <g fill="#ff2e88">
+    <rect x="230" y="170" width="2" height="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="700" y="40" width="2" height="2"><animate attributeName="opacity" values="1;0.1;1" dur="1.9s" repeatCount="indefinite"/></rect>
+    <rect x="980" y="70" width="2" height="2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.3s" repeatCount="indefinite"/></rect>
+    <rect x="380" y="330" width="3" height="3"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.4s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- title with chromatic aberration -->
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-weight="bold" font-size="86" letter-spacing="6">
+    <!-- glitch jitter group -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0; 0 0; -6 2; 5 -2; -3 1; 0 0; 0 0; 7 -1; -5 2; 0 0"
+        keyTimes="0; 0.5; 0.52; 0.54; 0.56; 0.58; 0.8; 0.82; 0.84; 0.86"
+        dur="3.5s" repeatCount="indefinite"/>
+      <text x="80" y="160" fill="#ff2e88" opacity="0.85" transform="translate(-4,0)">ALI MALIK</text>
+      <text x="80" y="160" fill="#00e5ff" opacity="0.85" transform="translate(4,1)">ALI MALIK</text>
+      <text x="80" y="160" fill="url(#titleGrad)">ALI MALIK</text>
+    </g>
+  </g>
+
+  <!-- caption -->
+  <g font-family="ui-monospace,Menlo,Consolas,monospace">
+    <text x="84" y="205" fill="#00e5ff" font-size="22" letter-spacing="8">
+      FULLSTACK ENGINEER
+      <animate attributeName="opacity" values="1;1;0.35;1;1;0.6;1" keyTimes="0;0.42;0.44;0.46;0.7;0.72;0.74" dur="5s" repeatCount="indefinite"/>
+    </text>
+    <rect x="84" y="220" width="14" height="14" fill="#ff2e88" filter="url(#glowMagenta)"/>
+    <text x="108" y="232" fill="#9a90c0" font-size="15" letter-spacing="2">// building secure, fast, human web</text>
+    <text x="84" y="262" fill="#7b2ff7" font-size="13" letter-spacing="3">[ OK ] node · rust · ts · postgres · 10y</text>
+  </g>
+
+  <!-- Arabic -->
+  <text x="84" y="310" fill="#ff2e88" font-family="Georgia,serif" font-size="30" opacity="0.9" direction="rtl">علي مالك</text>
+  <text x="84" y="340" fill="#00e5ff" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="4" opacity="0.65">SYS.ONLINE :: ALI_MALIK :: v2.0</text>
+
+  <!-- chip medallion -->
+  <g>
+    <rect x="900" y="120" width="180" height="180" rx="18" fill="#120a24" stroke="#ff2e88" stroke-width="2" filter="url(#glowMagenta)"/>
+    <g clip-path="url(#chipClip)">
+      <!-- circuit traces -->
+      <g stroke="#00e5ff" stroke-width="1.2" fill="none" opacity="0.6">
+        <path d="M900 150 H940 V180 H980"/>
+        <path d="M1080 170 H1040 V200 H1000"/>
+        <path d="M900 250 H930 V230 H970"/>
+        <path d="M1080 260 H1050 V240"/>
+        <path d="M940 300 V270 H990"/>
+      </g>
+      <g fill="#00e5ff">
+        <circle cx="980" cy="180" r="2.5"/>
+        <circle cx="1000" cy="200" r="2.5"/>
+        <circle cx="970" cy="230" r="2.5"/>
+        <circle cx="1050" cy="240" r="2.5"/>
+        <circle cx="990" cy="270" r="2.5"/>
+      </g>
+      <!-- portrait silhouette -->
+      <g fill="#ff2e88" opacity="0.92">
+        <ellipse cx="990" cy="188" rx="26" ry="30"/>
+        <path d="M948 300 Q955 238 990 236 Q1025 238 1032 300 Z"/>
+      </g>
+      <!-- visor -->
+      <rect x="966" y="182" width="48" height="9" rx="4" fill="#00e5ff">
+        <animate attributeName="opacity" values="1;0.5;1" dur="2.2s" repeatCount="indefinite"/>
+      </rect>
+      <!-- scanline sweep inside chip -->
+      <rect x="900" y="120" width="180" height="6" fill="#00e5ff" opacity="0.18">
+        <animate attributeName="y" values="120;294;120" dur="6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <!-- pins -->
+    <g stroke="#7b2ff7" stroke-width="3">
+      <line x1="930" y1="112" x2="930" y2="120"/><line x1="960" y1="112" x2="960" y2="120"/>
+      <line x1="990" y1="112" x2="990" y2="120"/><line x1="1020" y1="112" x2="1020" y2="120"/>
+      <line x1="1050" y1="112" x2="1050" y2="120"/>
+      <line x1="930" y1="300" x2="930" y2="308"/><line x1="960" y1="300" x2="960" y2="308"/>
+      <line x1="990" y1="300" x2="990" y2="308"/><line x1="1020" y1="300" x2="1020" y2="308"/>
+      <line x1="1050" y1="300" x2="1050" y2="308"/>
+    </g>
+    <text x="990" y="345" text-anchor="middle" fill="#9a90c0" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="4">PORTRAIT.EXE</text>
+  </g>
+
+  <!-- decorative frame corners -->
+  <g stroke="#00e5ff" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M20 50 V20 H50"/>
+    <path d="M1150 20 H1180 V50"/>
+    <path d="M20 370 V400 H50"/>
+    <path d="M1150 400 H1180 V370"/>
+  </g>
+
+  <!-- scanlines overlay -->
+  <rect width="1200" height="420" fill="url(#scanlines)" pointer-events="none"/>
+</svg>

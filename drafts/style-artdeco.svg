@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Ali Malik - Art Deco profile hero</title>
+  <desc id="d">Emerald and champagne-gold Art Deco composition: sunburst fan behind a geometric portrait medallion, ziggurat frame, chevrons and twin rules.</desc>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="60%" r="50%">
+      <stop offset="0" stop-color="#d4af37" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#d4af37" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5efdc" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff6d0" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#f5efdc" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="chev" width="40" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 9 L20 1 L40 9" fill="none" stroke="#d4af37" stroke-width="1"/>
+    </pattern>
+    <g id="step" fill="none" stroke="#d4af37" stroke-width="1.2">
+      <path d="M28 66 H38 V56 H48 V46 H58 V36"/>
+      <path d="M34 72 H42 V64 H50 V56 H58 V48" stroke-width="0.7" opacity="0.6"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="420" fill="#0c2a24"/>
+  <circle cx="600" cy="254" r="210" fill="url(#glow)"/>
+
+  <!-- ziggurat frame -->
+  <rect x="18" y="18" width="1164" height="384" fill="none" stroke="#d4af37" stroke-width="1.6"/>
+  <rect x="28" y="28" width="1144" height="364" fill="none" stroke="#d4af37" stroke-width="0.7" opacity="0.75"/>
+  <use href="#step"/>
+  <use href="#step" transform="translate(1200,0) scale(-1,1)"/>
+  <use href="#step" transform="translate(0,420) scale(1,-1)"/>
+  <use href="#step" transform="translate(1200,420) scale(-1,-1)"/>
+
+  <!-- stepped pediment -->
+  <g fill="none" stroke="#d4af37" stroke-width="1.2">
+    <path d="M556 18 V28 H568 V38 H580 V46 H620 V38 H632 V28 H644 V18"/>
+    <path d="M570 18 V24 H582 V34 H618 V24 H630 V18" stroke-width="0.7" opacity="0.7"/>
+  </g>
+  <path d="M600 48 L606 54 L600 60 L594 54 Z" fill="#d4af37" opacity="0.9"/>
+
+  <!-- sunburst fan -->
+  <g stroke="#d4af37" stroke-linecap="round">
+    <line x1="546" y1="254" x2="506" y2="254" stroke-width="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-0s" repeatCount="indefinite"/></line>
+    <line x1="548" y1="240" x2="509" y2="230" stroke-width="0.9"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-0.46s" repeatCount="indefinite"/></line>
+    <line x1="553" y1="227" x2="519" y2="207" stroke-width="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-0.92s" repeatCount="indefinite"/></line>
+    <line x1="562" y1="216" x2="534" y2="188" stroke-width="0.9"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-1.38s" repeatCount="indefinite"/></line>
+    <line x1="573" y1="207" x2="553" y2="173" stroke-width="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-1.84s" repeatCount="indefinite"/></line>
+    <line x1="586" y1="202" x2="576" y2="163" stroke-width="0.9"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-2.3s" repeatCount="indefinite"/></line>
+    <line x1="600" y1="200" x2="600" y2="160" stroke-width="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-2.76s" repeatCount="indefinite"/></line>
+    <line x1="614" y1="202" x2="624" y2="163" stroke-width="0.9"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-3.22s" repeatCount="indefinite"/></line>
+    <line x1="627" y1="207" x2="647" y2="173" stroke-width="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-3.68s" repeatCount="indefinite"/></line>
+    <line x1="638" y1="216" x2="666" y2="188" stroke-width="0.9"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-4.14s" repeatCount="indefinite"/></line>
+    <line x1="647" y1="227" x2="681" y2="207" stroke-width="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-4.6s" repeatCount="indefinite"/></line>
+    <line x1="652" y1="240" x2="691" y2="230" stroke-width="0.9"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-5.06s" repeatCount="indefinite"/></line>
+    <line x1="654" y1="254" x2="694" y2="254" stroke-width="1.4"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="6s" begin="-5.52s" repeatCount="indefinite"/></line>
+  </g>
+  <path d="M526 254 A74 74 0 0 1 674 254" fill="none" stroke="#d4af37" stroke-width="0.7" opacity="0.55"/>
+  <path d="M512 254 A88 88 0 0 1 688 254" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-dasharray="2 6" opacity="0.5"/>
+
+  <!-- portrait medallion -->
+  <circle cx="600" cy="254" r="42" fill="#0c2a24" stroke="#d4af37" stroke-width="1.5"/>
+  <circle cx="600" cy="254" r="36" fill="none" stroke="#d4af37" stroke-width="0.7" opacity="0.7"/>
+  <path d="M600 206 L604 212 L600 218 L596 212 Z" fill="#d4af37"/>
+  <g stroke="#d4af37" fill="none" stroke-width="1.3">
+    <ellipse cx="600" cy="241" rx="6.5" ry="8"/>
+    <path d="M592 241 A8 9 0 0 1 608 241" stroke-width="0.8"/>
+    <path d="M597 249 V254 M603 249 V254"/>
+    <path d="M584 278 C 586 264 593 257 600 257 C 607 257 614 264 616 278"/>
+    <path d="M591 271 L600 278 L609 271" stroke-width="0.9"/>
+  </g>
+
+  <!-- name -->
+  <text x="607" y="100" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="50" letter-spacing="14" fill="#f5efdc">ALI MALIK</text>
+
+  <!-- double rule with shimmer -->
+  <line x1="380" y1="114" x2="820" y2="114" stroke="#d4af37" stroke-width="0.8" opacity="0.8"/>
+  <line x1="380" y1="118" x2="820" y2="118" stroke="#d4af37" stroke-width="0.8" opacity="0.8"/>
+  <rect x="380" y="111" width="46" height="7" fill="url(#shim)">
+    <animate attributeName="x" values="380;774;380" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- role line -->
+  <text x="604" y="146" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="15" letter-spacing="7" fill="#d4af37">FULLSTACK ENGINEER</text>
+  <line x1="340" y1="141" x2="406" y2="141" stroke="#d4af37" stroke-width="0.8" opacity="0.8"/>
+  <line x1="794" y1="141" x2="860" y2="141" stroke="#d4af37" stroke-width="0.8" opacity="0.8"/>
+  <path d="M420 135 L426 141 L420 147 L414 141 Z" fill="#d4af37"/>
+  <path d="M780 135 L786 141 L780 147 L774 141 Z" fill="#d4af37"/>
+
+  <!-- arabic -->
+  <text x="600" y="340" text-anchor="middle" font-family="'Noto Naskh Arabic','Amiri','Scheherazade New',Georgia,serif" font-size="22" fill="#d4af37">علي مالك</text>
+  <path d="M600 306 L605 312 L600 318 L595 312 Z" fill="#d4af37" opacity="0.9"/>
+
+  <!-- lower rules and chevron band -->
+  <line x1="380" y1="352" x2="820" y2="352" stroke="#d4af37" stroke-width="0.7" opacity="0.7"/>
+  <line x1="380" y1="356" x2="820" y2="356" stroke="#d4af37" stroke-width="0.7" opacity="0.7"/>
+  <rect x="60" y="360" width="1080" height="10" fill="url(#chev)" opacity="0.4"/>
+
+  <!-- caption -->
+  <text x="601" y="386" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="3" fill="#d4af37" opacity="0.85">GITHUB / ALIMALIKALI · MMXXVI</text>
+
+  <!-- diamond sparkles -->
+  <g fill="#f5efdc">
+    <path d="M150 84 L156 90 L150 96 L144 90 Z"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" begin="-0s" repeatCount="indefinite"/></path>
+    <path d="M1050 84 L1056 90 L1050 96 L1044 90 Z"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" begin="-0.66s" repeatCount="indefinite"/></path>
+    <path d="M150 330 L156 336 L150 342 L144 336 Z"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" begin="-1.32s" repeatCount="indefinite"/></path>
+    <path d="M1050 330 L1056 336 L1050 342 L1044 336 Z"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" begin="-1.98s" repeatCount="indefinite"/></path>
+    <path d="M330 254 L336 260 L330 266 L324 260 Z"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" begin="-2.64s" repeatCount="indefinite"/></path>
+    <path d="M870 254 L876 260 L870 266 L864 260 Z"><animate attributeName="opacity" values="0.15;1;0.15" dur="4s" begin="-3.3s" repeatCount="indefinite"/></path>
+  </g>
+</svg>

@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ali Malik - Fullstack Engineer, pixel art banner">
+<title>Ali Malik - Fullstack Engineer</title>
+<defs>
+<pattern id="grass" width="16" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="8" height="8" fill="#00e436"/><rect x="8" y="0" width="8" height="8" fill="#008751"/></pattern>
+<pattern id="dirt" width="32" height="16" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="32" height="16" fill="#ab5236"/><rect x="8" y="4" width="8" height="8" fill="#7e2553"/><rect x="24" y="10" width="4" height="4" fill="#5f574f"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="4" height="2" fill="#000000" opacity="0.12"/></pattern>
+<g id="gA" fill="currentColor"><rect x="8" y="0" width="24" height="8"/><rect x="0" y="8" width="8" height="8"/><rect x="32" y="8" width="8" height="8"/><rect x="0" y="16" width="8" height="8"/><rect x="32" y="16" width="8" height="8"/><rect x="0" y="24" width="40" height="8"/><rect x="0" y="32" width="8" height="8"/><rect x="32" y="32" width="8" height="8"/><rect x="0" y="40" width="8" height="8"/><rect x="32" y="40" width="8" height="8"/><rect x="0" y="48" width="8" height="8"/><rect x="32" y="48" width="8" height="8"/></g>
+<g id="gL" fill="currentColor"><rect x="0" y="0" width="8" height="8"/><rect x="0" y="8" width="8" height="8"/><rect x="0" y="16" width="8" height="8"/><rect x="0" y="24" width="8" height="8"/><rect x="0" y="32" width="8" height="8"/><rect x="0" y="40" width="8" height="8"/><rect x="0" y="48" width="40" height="8"/></g>
+<g id="gI" fill="currentColor"><rect x="0" y="0" width="40" height="8"/><rect x="16" y="8" width="8" height="8"/><rect x="16" y="16" width="8" height="8"/><rect x="16" y="24" width="8" height="8"/><rect x="16" y="32" width="8" height="8"/><rect x="16" y="40" width="8" height="8"/><rect x="0" y="48" width="40" height="8"/></g>
+<g id="gM" fill="currentColor"><rect x="0" y="0" width="8" height="8"/><rect x="32" y="0" width="8" height="8"/><rect x="0" y="8" width="16" height="8"/><rect x="24" y="8" width="16" height="8"/><rect x="0" y="16" width="8" height="8"/><rect x="16" y="16" width="8" height="8"/><rect x="32" y="16" width="8" height="8"/><rect x="0" y="24" width="8" height="8"/><rect x="16" y="24" width="8" height="8"/><rect x="32" y="24" width="8" height="8"/><rect x="0" y="32" width="8" height="8"/><rect x="32" y="32" width="8" height="8"/><rect x="0" y="40" width="8" height="8"/><rect x="32" y="40" width="8" height="8"/><rect x="0" y="48" width="8" height="8"/><rect x="32" y="48" width="8" height="8"/></g>
+<g id="gK" fill="currentColor"><rect x="0" y="0" width="8" height="8"/><rect x="32" y="0" width="8" height="8"/><rect x="0" y="8" width="8" height="8"/><rect x="24" y="8" width="8" height="8"/><rect x="0" y="16" width="8" height="8"/><rect x="16" y="16" width="8" height="8"/><rect x="0" y="24" width="16" height="8"/><rect x="0" y="32" width="8" height="8"/><rect x="16" y="32" width="8" height="8"/><rect x="0" y="40" width="8" height="8"/><rect x="24" y="40" width="8" height="8"/><rect x="0" y="48" width="8" height="8"/><rect x="32" y="48" width="8" height="8"/></g>
+</defs>
+<rect x="0" y="0" width="1200" height="420" fill="#1a1c2c"/>
+<rect x="120" y="36" width="4" height="4" fill="#fff1e8"/>
+<rect x="176" y="60" width="4" height="4" fill="#83769c"/>
+<rect x="248" y="28" width="4" height="4" fill="#fff1e8"/>
+<rect x="330" y="52" width="4" height="4" fill="#ff77a8"/>
+<rect x="430" y="32" width="4" height="4" fill="#fff1e8"/>
+<rect x="520" y="60" width="4" height="4" fill="#29adff"/>
+<rect x="566" y="40" width="4" height="4" fill="#fff1e8"/>
+<g>
+<animateTransform attributeName="transform" type="translate" from="-180 44" to="1380 44" dur="30s" repeatCount="indefinite"/>
+<rect x="8" y="24" width="128" height="16" fill="#83769c"/>
+<rect x="24" y="16" width="96" height="8" fill="#83769c"/>
+<rect x="48" y="8" width="48" height="8" fill="#83769c"/>
+<rect x="16" y="40" width="112" height="8" fill="#5f574f"/>
+</g>
+<rect x="16" y="360" width="1168" height="8" fill="url(#grass)"/>
+<rect x="16" y="368" width="1168" height="40" fill="url(#dirt)"/>
+<rect x="620" y="60" width="512" height="176" fill="#1d2b53"/>
+<rect x="612" y="68" width="528" height="160" fill="#1d2b53"/>
+<rect x="624" y="64" width="504" height="168" fill="#fff1e8"/>
+<rect x="616" y="72" width="520" height="152" fill="#fff1e8"/>
+<rect x="1012" y="236" width="28" height="8" fill="#1d2b53"/>
+<rect x="1000" y="244" width="24" height="8" fill="#1d2b53"/>
+<rect x="988" y="252" width="20" height="8" fill="#1d2b53"/>
+<rect x="1016" y="232" width="20" height="8" fill="#fff1e8"/>
+<rect x="1004" y="240" width="16" height="8" fill="#fff1e8"/>
+<rect x="992" y="248" width="12" height="8" fill="#fff1e8"/>
+<text x="652" y="152" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="30" fill="#1a1c2c" letter-spacing="3" font-weight="700">HELLO WORLD</text>
+<text x="652" y="196" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" fill="#83769c" letter-spacing="2">&gt; PRESS START</text>
+<g>
+<rect x="1054" y="270" width="36" height="6" fill="#1d2b53"/>
+<rect x="1048" y="276" width="6" height="6" fill="#1d2b53"/>
+<rect x="1054" y="276" width="36" height="6" fill="#ff004d"/>
+<rect x="1090" y="276" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="282" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="282" width="48" height="6" fill="#ff004d"/>
+<rect x="1096" y="282" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="288" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="288" width="6" height="6" fill="#ff004d"/>
+<rect x="1054" y="288" width="36" height="6" fill="#ffccaa"/>
+<rect x="1090" y="288" width="6" height="6" fill="#ff004d"/>
+<rect x="1096" y="288" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="294" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="294" width="6" height="6" fill="#ff004d"/>
+<rect x="1054" y="294" width="36" height="6" fill="#ffccaa"/>
+<rect x="1090" y="294" width="6" height="6" fill="#ff004d"/>
+<rect x="1096" y="294" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="300" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="300" width="6" height="6" fill="#ffccaa"/>
+<rect x="1060" y="300" width="24" height="6" fill="#ffccaa"/>
+<rect x="1090" y="300" width="6" height="6" fill="#ffccaa"/>
+<rect x="1096" y="300" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="306" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="306" width="6" height="6" fill="#ffccaa"/>
+<rect x="1060" y="306" width="24" height="6" fill="#ffccaa"/>
+<rect x="1090" y="306" width="6" height="6" fill="#ffccaa"/>
+<rect x="1096" y="306" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="312" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="312" width="48" height="6" fill="#ffccaa"/>
+<rect x="1096" y="312" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="318" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="318" width="18" height="6" fill="#ffccaa"/>
+<rect x="1066" y="318" width="12" height="6" fill="#ff004d"/>
+<rect x="1078" y="318" width="18" height="6" fill="#ffccaa"/>
+<rect x="1096" y="318" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="324" width="6" height="6" fill="#1d2b53"/>
+<rect x="1054" y="324" width="36" height="6" fill="#ffccaa"/>
+<rect x="1090" y="324" width="6" height="6" fill="#1d2b53"/>
+<rect x="1054" y="330" width="6" height="6" fill="#1d2b53"/>
+<rect x="1060" y="330" width="24" height="6" fill="#ffccaa"/>
+<rect x="1084" y="330" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="336" width="6" height="6" fill="#1d2b53"/>
+<rect x="1054" y="336" width="42" height="6" fill="#29adff"/>
+<rect x="1096" y="336" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="342" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="342" width="48" height="6" fill="#29adff"/>
+<rect x="1096" y="342" width="6" height="6" fill="#1d2b53"/>
+<rect x="1042" y="348" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="348" width="48" height="6" fill="#29adff"/>
+<rect x="1096" y="348" width="6" height="6" fill="#1d2b53"/>
+<rect x="1048" y="354" width="6" height="6" fill="#1d2b53"/>
+<rect x="1054" y="354" width="36" height="6" fill="#83769c"/>
+<rect x="1090" y="354" width="6" height="6" fill="#1d2b53"/>
+<g id="eyes">
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.9;0.93;0.96;1" dur="4s" repeatCount="indefinite"/>
+<rect x="1054" y="300" width="6" height="6" fill="#1a1c2c"/>
+<rect x="1084" y="300" width="6" height="6" fill="#1a1c2c"/>
+<rect x="1054" y="306" width="6" height="6" fill="#1a1c2c"/>
+<rect x="1084" y="306" width="6" height="6" fill="#1a1c2c"/>
+</g>
+</g>
+<g color="#7e2553" transform="translate(4,4)">
+<use href="#gA" xlink:href="#gA" x="64" y="84"/>
+<use href="#gL" xlink:href="#gL" x="112" y="84"/>
+<use href="#gI" xlink:href="#gI" x="160" y="84"/>
+<use href="#gM" xlink:href="#gM" x="256" y="84"/>
+<use href="#gA" xlink:href="#gA" x="304" y="84"/>
+<use href="#gL" xlink:href="#gL" x="352" y="84"/>
+<use href="#gI" xlink:href="#gI" x="400" y="84"/>
+<use href="#gK" xlink:href="#gK" x="448" y="84"/>
+</g>
+<g color="#ffec27" transform="translate(0,0)">
+<use href="#gA" xlink:href="#gA" x="64" y="84"/>
+<use href="#gL" xlink:href="#gL" x="112" y="84"/>
+<use href="#gI" xlink:href="#gI" x="160" y="84"/>
+<use href="#gM" xlink:href="#gM" x="256" y="84"/>
+<use href="#gA" xlink:href="#gA" x="304" y="84"/>
+<use href="#gL" xlink:href="#gL" x="352" y="84"/>
+<use href="#gI" xlink:href="#gI" x="400" y="84"/>
+<use href="#gK" xlink:href="#gK" x="448" y="84"/>
+</g>
+<rect x="64" y="160" width="424" height="4" fill="#5f574f"/>
+<rect x="64" y="160" width="8" height="4" fill="#ff004d"/>
+<rect x="240" y="160" width="8" height="4" fill="#ffa300"/>
+<rect x="480" y="160" width="8" height="4" fill="#29adff"/>
+<text x="64" y="190" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="24" fill="#29adff" letter-spacing="8">FULLSTACK ENGINEER</text>
+<rect x="68" y="214" width="8" height="4" fill="#ff004d"/><rect x="80" y="214" width="8" height="4" fill="#ff004d"/><rect x="64" y="218" width="28" height="4" fill="#ff004d"/><rect x="64" y="222" width="28" height="4" fill="#ff004d"/><rect x="68" y="226" width="20" height="4" fill="#ff004d"/><rect x="72" y="230" width="12" height="4" fill="#ff004d"/><rect x="76" y="234" width="4" height="4" fill="#ff004d"/>
+<text x="100" y="234" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#ff77a8" letter-spacing="2">&#215;3</text>
+<g transform="translate(196,230)">
+<g>
+<animateTransform attributeName="transform" type="scale" values="1 1;0.12 1;1 1;1 1" keyTimes="0;0.45;0.6;1" dur="2.4s" repeatCount="indefinite"/>
+<rect x="-8" y="-16" width="16" height="4" fill="#ffa300"/>
+<rect x="-12" y="-12" width="4" height="4" fill="#ffa300"/>
+<rect x="-8" y="-12" width="16" height="4" fill="#ffec27"/>
+<rect x="8" y="-12" width="4" height="4" fill="#ffa300"/>
+<rect x="-16" y="-8" width="4" height="4" fill="#ffa300"/>
+<rect x="-12" y="-8" width="8" height="4" fill="#ffec27"/>
+<rect x="-4" y="-8" width="8" height="4" fill="#fff1e8"/>
+<rect x="4" y="-8" width="8" height="4" fill="#ffec27"/>
+<rect x="12" y="-8" width="4" height="4" fill="#ffa300"/>
+<rect x="-16" y="-4" width="4" height="4" fill="#ffa300"/>
+<rect x="-12" y="-4" width="8" height="4" fill="#ffec27"/>
+<rect x="-4" y="-4" width="8" height="4" fill="#fff1e8"/>
+<rect x="4" y="-4" width="8" height="4" fill="#ffec27"/>
+<rect x="12" y="-4" width="4" height="4" fill="#ffa300"/>
+<rect x="-16" y="0" width="4" height="4" fill="#ffa300"/>
+<rect x="-12" y="0" width="8" height="4" fill="#ffec27"/>
+<rect x="-4" y="0" width="8" height="4" fill="#fff1e8"/>
+<rect x="4" y="0" width="8" height="4" fill="#ffec27"/>
+<rect x="12" y="0" width="4" height="4" fill="#ffa300"/>
+<rect x="-16" y="4" width="4" height="4" fill="#ffa300"/>
+<rect x="-12" y="4" width="8" height="4" fill="#ffec27"/>
+<rect x="-4" y="4" width="8" height="4" fill="#fff1e8"/>
+<rect x="4" y="4" width="8" height="4" fill="#ffec27"/>
+<rect x="12" y="4" width="4" height="4" fill="#ffa300"/>
+<rect x="-12" y="8" width="4" height="4" fill="#ffa300"/>
+<rect x="-8" y="8" width="16" height="4" fill="#ffec27"/>
+<rect x="8" y="8" width="4" height="4" fill="#ffa300"/>
+<rect x="-8" y="12" width="16" height="4" fill="#ffa300"/>
+</g>
+</g>
+<text x="222" y="234" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#fff1e8" letter-spacing="2">&#215;99</text>
+<text x="320" y="234" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#29adff" letter-spacing="2">LV 10</text>
+<text x="430" y="234" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#ffec27" letter-spacing="2">1UP</text>
+<text x="64" y="288" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" fill="#ff77a8" letter-spacing="2">&gt; INSERT COIN</text>
+<rect x="258" y="270" width="12" height="22" fill="#ff77a8"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<rect x="12" y="12" width="1176" height="396" fill="url(#scan)"/>
+<rect x="8" y="8" width="1184" height="4" fill="#83769c"/>
+<rect x="8" y="408" width="1184" height="4" fill="#83769c"/>
+<rect x="8" y="8" width="4" height="404" fill="#83769c"/>
+<rect x="1188" y="8" width="4" height="404" fill="#83769c"/>
+<rect x="8" y="8" width="12" height="12" fill="#ffec27"/>
+<rect x="1180" y="8" width="12" height="12" fill="#ffec27"/>
+<rect x="8" y="400" width="12" height="12" fill="#ffec27"/>
+<rect x="1180" y="400" width="12" height="12" fill="#ffec27"/>
+</svg>

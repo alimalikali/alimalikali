@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Ukiyo-e woodblock hero: great wave, sun disc, portrait medallion seal, Ali Malik">
+  <defs>
+    <clipPath id="medallionClip"><circle cx="1060" cy="300" r="52"/></clipPath>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1200" height="420" fill="#f6efe0"/>
+
+  <!-- sun disc -->
+  <g>
+    <circle cx="1080" cy="92" r="48" fill="#c2502a">
+      <animate attributeName="opacity" values="0.55;0.95;0.55" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1080" cy="92" r="58" fill="none" stroke="#c2502a" stroke-width="1.5" opacity="0.4"/>
+    <path d="M 1046 74 a 40 40 0 0 1 30 -14" fill="none" stroke="#f6efe0" stroke-width="2" opacity="0.5"/>
+    <path d="M 1040 96 a 46 46 0 0 1 22 32" fill="none" stroke="#f6efe0" stroke-width="2" opacity="0.35"/>
+  </g>
+
+  <!-- distant mountain band -->
+  <g>
+    <path d="M 560 420 L 648 332 L 704 374 L 776 300 L 868 420 Z" fill="#8a8377" opacity="0.5"/>
+    <path d="M 640 420 L 700 372 L 742 398 L 790 360 L 840 420 Z" fill="#8a8377" opacity="0.35"/>
+    <path d="M 690 360 L 720 380 M 762 322 L 790 348" stroke="#f6efe0" stroke-width="2" opacity="0.6"/>
+  </g>
+
+  <!-- carved hatch behind the name -->
+  <g stroke="#8a8377" stroke-width="1" opacity="0.25">
+    <path d="M 600 320 h 380 M 600 330 h 380 M 600 340 h 380"/>
+  </g>
+
+  <!-- twinkling specks -->
+  <g fill="#8a8377">
+    <path d="M 620 50 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.6s" repeatCount="indefinite" begin="0s"/>
+    </path>
+    <path d="M 726 96 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.4s" repeatCount="indefinite" begin="0.8s"/>
+    </path>
+    <path d="M 844 44 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.2s" repeatCount="indefinite" begin="1.6s"/>
+    </path>
+    <path d="M 962 118 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="5s" repeatCount="indefinite" begin="0.4s"/>
+    </path>
+    <path d="M 1132 168 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="4s" repeatCount="indefinite" begin="2.1s"/>
+    </path>
+    <path d="M 1162 52 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.8s" repeatCount="indefinite" begin="1.2s"/>
+    </path>
+    <path d="M 664 138 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.8s" repeatCount="indefinite" begin="2.6s"/>
+    </path>
+    <path d="M 1004 58 l 1.6 4.4 4.4 1.6 -4.4 1.6 -1.6 4.4 -1.6 -4.4 -4.4 -1.6 4.4 -1.6 Z">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" repeatCount="indefinite" begin="1.9s"/>
+    </path>
+  </g>
+
+  <!-- great wave -->
+  <path d="M -10 430 L -10 292 C 40 236 128 210 196 228 C 148 186 168 118 242 98 C 326 76 404 134 418 196 C 452 168 506 178 522 220 C 542 272 506 336 458 382 C 440 400 430 412 426 430 Z" fill="#211d16"/>
+
+  <!-- carved texture inside the wave -->
+  <g stroke="#f6efe0" stroke-width="1.6" fill="none" opacity="0.22">
+    <path d="M 34 302 C 86 264 138 250 178 254"/>
+    <path d="M 58 330 C 108 296 150 284 188 286"/>
+    <path d="M 96 360 C 140 332 176 320 206 322"/>
+    <path d="M 220 128 C 262 112 312 120 344 148"/>
+    <path d="M 250 160 C 290 146 330 154 358 180"/>
+    <path d="M 470 250 C 486 282 474 318 448 346"/>
+  </g>
+
+  <!-- the one carved line that draws itself -->
+  <path d="M 12 320 C 70 268 140 244 206 246 C 168 210 172 146 236 124 C 300 104 372 148 392 204 C 428 182 478 190 496 226"
+        pathLength="1000" fill="none" stroke="#f6efe0" stroke-width="2.5" stroke-linecap="round"
+        stroke-dasharray="1000" stroke-dashoffset="1000">
+    <animate attributeName="stroke-dashoffset" from="1000" to="0" dur="3s" begin="0.4s" fill="freeze"/>
+  </path>
+
+  <!-- foam curl group A -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="6s" repeatCount="indefinite" begin="0s"/>
+    <circle cx="230" cy="104" r="13" fill="#f6efe0"/>
+    <circle cx="254" cy="92" r="10" fill="#f6efe0"/>
+    <circle cx="216" cy="118" r="8" fill="#f6efe0"/>
+    <circle cx="268" cy="102" r="6" fill="#f6efe0"/>
+    <g fill="none" stroke="#211d16" stroke-width="2">
+      <path d="M 222 106 a 8 8 0 1 1 12 5"/>
+      <path d="M 250 92 a 6 6 0 1 1 8 4"/>
+      <path d="M 211 118 a 5 5 0 1 1 7 3"/>
+    </g>
+  </g>
+
+  <!-- foam curl group B -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="5.2s" repeatCount="indefinite" begin="1.1s"/>
+    <circle cx="410" cy="192" r="11" fill="#f6efe0"/>
+    <circle cx="432" cy="186" r="8" fill="#f6efe0"/>
+    <circle cx="396" cy="206" r="6" fill="#f6efe0"/>
+    <g fill="none" stroke="#211d16" stroke-width="2">
+      <path d="M 404 192 a 7 7 0 1 1 10 4"/>
+      <path d="M 430 186 a 5 5 0 1 1 6 3"/>
+    </g>
+  </g>
+
+  <!-- foam curl group C -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="7s" repeatCount="indefinite" begin="2.3s"/>
+    <circle cx="514" cy="218" r="9" fill="#f6efe0"/>
+    <circle cx="534" cy="228" r="6" fill="#f6efe0"/>
+    <circle cx="498" cy="230" r="5" fill="#f6efe0"/>
+    <g fill="none" stroke="#211d16" stroke-width="1.8">
+      <path d="M 508 218 a 6 6 0 1 1 8 4"/>
+      <path d="M 532 228 a 4 4 0 1 1 5 2"/>
+    </g>
+  </g>
+
+  <!-- name block -->
+  <path d="M 622 218 h 64" stroke="#c2502a" stroke-width="3"/>
+  <text x="620" y="196" font-family="Georgia,serif" font-size="64" letter-spacing="10" fill="#211d16">ALI MALIK</text>
+  <text x="620" y="256" font-family="'Noto Naskh Arabic','Amiri','Scheherazade New',serif" font-size="40" fill="#c2502a" direction="rtl">علي مالك</text>
+  <text x="622" y="290" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="5" fill="#8a8377">GITHUB / ALIMALIKALI</text>
+
+  <!-- portrait medallion, temple-seal style -->
+  <g>
+    <circle cx="1060" cy="300" r="56" fill="none" stroke="#211d16" stroke-width="2"/>
+    <circle cx="1060" cy="300" r="52" fill="#f6efe0" stroke="#211d16" stroke-width="3"/>
+    <g clip-path="url(#medallionClip)">
+      <!-- shoulders / robe -->
+      <path d="M 1026 340 C 1030 310 1090 310 1094 340 L 1094 356 L 1026 356 Z" fill="#211d16"/>
+      <!-- head, abstract brush, no facial detail -->
+      <circle cx="1060" cy="282" r="14" fill="#211d16"/>
+      <!-- hair sweep, one brush stroke -->
+      <path d="M 1044 274 C 1048 256 1076 254 1080 274 C 1074 264 1052 264 1044 274 Z" fill="#211d16"/>
+      <!-- collar carved line -->
+      <path d="M 1048 336 C 1054 326 1066 326 1072 336" fill="none" stroke="#f6efe0" stroke-width="2"/>
+    </g>
+    <!-- seal accent -->
+    <path d="M 1038 344 a 30 30 0 0 0 44 0" fill="none" stroke="#c2502a" stroke-width="3"/>
+    <path d="M 1054 244 l 6 -10 6 10 Z" fill="#c2502a"/>
+  </g>
+</svg>

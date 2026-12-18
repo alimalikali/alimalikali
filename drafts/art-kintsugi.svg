@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Kintsugi hero: a cracked ceramic bowl repaired in terracotta, with the name Ali Malik">
+  <title>ALI MALIK - kintsugi</title>
+  <desc>An ink-drawn ceramic bowl in six shards, its seams repaired in terracotta. A small circular seal medallion floats above one shard. Serif name, Arabic name, mono caption and an italic line.</desc>
+
+  <rect width="1200" height="420" fill="#f6efe0"/>
+
+  <!-- quiet wash of ink behind the text column -->
+  <g opacity="0.5">
+    <path d="M640,282 C760,276 900,278 1030,284" fill="none" stroke="#8a8377" stroke-width="0.8" opacity="0.5"/>
+    <path d="M640,86 C780,80 930,82 1090,88" fill="none" stroke="#8a8377" stroke-width="0.8" opacity="0.35"/>
+  </g>
+
+  <!-- eight twinkling specks -->
+  <g fill="#211d16">
+    <circle cx="82" cy="138" r="2">
+      <animate attributeName="opacity" values="0.15;0.85;0.15" dur="4.6s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="176" cy="86" r="1.6">
+      <animate attributeName="opacity" values="0.15;0.8;0.15" dur="5.4s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="120" r="2.2">
+      <animate attributeName="opacity" values="0.1;0.9;0.1" dur="6.2s" begin="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="560" cy="92" r="1.8">
+      <animate attributeName="opacity" values="0.15;0.85;0.15" dur="5s" begin="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="604" cy="330" r="2">
+      <animate attributeName="opacity" values="0.1;0.8;0.1" dur="5.8s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="304" r="1.5">
+      <animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.2s" begin="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="242" cy="58" r="1.8">
+      <animate attributeName="opacity" values="0.1;0.85;0.1" dur="6.8s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="424" cy="58" r="1.6">
+      <animate attributeName="opacity" values="0.15;0.8;0.15" dur="5.2s" begin="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- the broken bowl, six shards, each settling a hair -->
+  <g stroke="#211d16" stroke-width="1.8" stroke-linejoin="round" fill="#f6efe0">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.4 -0.8;0 0" keyTimes="0;0.3;1" dur="11s" begin="0s" repeatCount="indefinite"/>
+      <path d="M120,196 C178,186 240,182 300,181 L300,262 L140,255 C128,236 122,216 120,196 Z"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1.2 -1;0 0" keyTimes="0;0.3;1" dur="12s" begin="1.4s" repeatCount="indefinite"/>
+      <path d="M300,181 C382,177 470,184 540,196 C542,216 540,232 530,246 L400,258 L300,262 Z"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.5 0.8;0 0" keyTimes="0;0.3;1" dur="10.5s" begin="2.6s" repeatCount="indefinite"/>
+      <path d="M140,255 L300,262 L290,340 C244,335 190,320 155,292 C146,280 141,268 140,255 Z"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1.4 1;0 0" keyTimes="0;0.3;1" dur="12.5s" begin="0.7s" repeatCount="indefinite"/>
+      <path d="M300,262 L400,258 L420,320 C398,336 358,344 290,340 Z"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.2 1.1;0 0" keyTimes="0;0.3;1" dur="11.5s" begin="1.9s" repeatCount="indefinite"/>
+      <path d="M400,258 L530,246 C535,266 528,290 505,310 C480,330 454,332 420,320 Z"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1 1.3;0 0" keyTimes="0;0.3;1" dur="13s" begin="3.2s" repeatCount="indefinite"/>
+      <path d="M290,340 C330,345 366,343 400,336 L398,352 C352,358 312,352 290,340 Z"/>
+    </g>
+  </g>
+
+  <!-- kintsugi seams: quiet static thread, then the repair drawing itself -->
+  <g fill="none" stroke="#c2502a" stroke-linecap="round" opacity="0.35">
+    <path d="M300,181 L300,262" stroke-width="2"/>
+    <path d="M140,255 L300,262 L400,258 L530,246" stroke-width="3"/>
+    <path d="M300,262 L290,340" stroke-width="2.2"/>
+    <path d="M400,258 L420,320" stroke-width="2"/>
+    <path d="M290,340 C330,345 366,343 400,336" stroke-width="2.2"/>
+  </g>
+  <g fill="none" stroke="#c2502a" stroke-linecap="round">
+    <path d="M300,181 L300,262" pathLength="100" stroke-width="2.6" stroke-dasharray="100 100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.3;1" dur="10s" begin="0.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M140,255 L300,262 L400,258 L530,246" pathLength="100" stroke-width="3.6" stroke-dasharray="100 100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.3;1" dur="10s" begin="1.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M300,262 L290,340" pathLength="100" stroke-width="2.8" stroke-dasharray="100 100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.3;1" dur="10s" begin="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M400,258 L420,320" pathLength="100" stroke-width="2.4" stroke-dasharray="100 100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.3;1" dur="10s" begin="4.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M290,340 C330,345 366,343 400,336" pathLength="100" stroke-width="2.8" stroke-dasharray="100 100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.3;1" dur="10s" begin="5.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- seal medallion: abstract brush portrait, no face -->
+  <g transform="translate(470,110)">
+    <circle r="34" fill="#f6efe0" stroke="#211d16" stroke-width="1.8"/>
+    <circle r="29" fill="none" stroke="#c2502a" stroke-width="1" opacity="0.7"/>
+    <path d="M-15,14 C-15,-4 -2,-13 12,-9 C3,-3 -1,5 -1,16 C-1,22 3,26 9,25" fill="none" stroke="#211d16" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M-19,20 C-9,23 6,22 16,17" fill="none" stroke="#211d16" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="6" cy="-17" r="2.2" fill="#c2502a"/>
+  </g>
+
+  <!-- text column -->
+  <text x="648" y="152" font-family="Georgia,serif" font-size="60" letter-spacing="8" fill="#211d16">ALI MALIK</text>
+  <text x="650" y="208" font-family="'Noto Naskh Arabic','Amiri','Scheherazade New',serif" font-size="36" fill="#c2502a">علي مالك</text>
+  <text x="652" y="244" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" letter-spacing="3.5" fill="#8a8377">GITHUB / ALIMALIKALI</text>
+  <line x1="652" y1="300" x2="742" y2="300" stroke="#c2502a" stroke-width="1.2"/>
+  <text x="648" y="334" font-family="Georgia,serif" font-style="italic" font-size="20" fill="#8a8377">the crack is where the light enters</text>
+</svg>

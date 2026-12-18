@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">Ali Malik</title>
+  <desc id="dsc">Sumi-e ink wash hero: bamboo on the right, portrait medallion stone, name in serif and Arabic, seal stamp.</desc>
+
+  <rect width="1200" height="420" fill="#f6efe0"/>
+
+  <!-- ============ bamboo stalks ============ -->
+  <g fill="#211d16" stroke="none">
+    <!-- far right, faint -->
+    <path d="M1102 -10 C1100 90 1103 210 1101 320 C1100 370 1102 400 1102 420 L1109 420 C1110 390 1108 350 1109 300 C1111 190 1108 90 1110 -10 Z" opacity="0.26"/>
+    <!-- mid-right -->
+    <path d="M1012 -10 C1010 110 1014 250 1011 350 C1010 385 1012 405 1013 420 L1021 420 C1022 400 1020 370 1021 330 C1024 230 1020 110 1022 -10 Z" opacity="0.4"/>
+    <!-- left thin -->
+    <path d="M848 -10 C846 100 850 240 847 340 C846 380 848 405 849 420 L858 420 C859 395 857 360 858 320 C861 220 857 100 859 -10 Z" opacity="0.5"/>
+    <!-- main -->
+    <path d="M927 -20 C924 80 930 190 926 290 C924 350 928 390 928 420 L945 420 C945 385 942 340 943 280 C945 190 941 80 944 -20 Z" opacity="0.85"/>
+  </g>
+
+  <!-- joints -->
+  <g stroke="#211d16" fill="none" stroke-linecap="round">
+    <path d="M1100 130 C1104 128 1108 128 1111 130" stroke-width="2.5" opacity="0.4"/>
+    <path d="M1100 300 C1104 298 1108 298 1111 300" stroke-width="2.5" opacity="0.35"/>
+    <path d="M1009 120 C1014 118 1018 118 1023 120" stroke-width="3" opacity="0.55"/>
+    <path d="M1009 242 C1014 240 1018 240 1023 242" stroke-width="3" opacity="0.5"/>
+    <path d="M1009 358 C1014 356 1018 356 1023 358" stroke-width="3" opacity="0.45"/>
+    <path d="M845 92 C850 90 855 90 860 92" stroke-width="3" opacity="0.6"/>
+    <path d="M845 202 C850 200 855 200 860 202" stroke-width="3" opacity="0.55"/>
+    <path d="M845 312 C850 310 855 310 860 312" stroke-width="3" opacity="0.5"/>
+    <path d="M845 392 C850 390 855 390 860 392" stroke-width="3" opacity="0.45"/>
+    <path d="M922 46 C930 43 939 43 948 46" stroke-width="4.5" opacity="0.95"/>
+    <path d="M921 142 C930 139 940 139 949 142" stroke-width="4.5" opacity="0.9"/>
+    <path d="M921 238 C930 235 940 235 949 238" stroke-width="4.5" opacity="0.85"/>
+    <path d="M921 332 C930 329 940 329 949 332" stroke-width="4.5" opacity="0.8"/>
+    <path d="M921 398 C930 395 940 395 949 398" stroke-width="4.5" opacity="0.7"/>
+  </g>
+  <!-- node gaps: little paper slivers just below joints -->
+  <g stroke="#f6efe0" stroke-width="2" opacity="0.45">
+    <path d="M926 52 L944 52"/>
+    <path d="M926 148 L944 148"/>
+    <path d="M926 244 L944 244"/>
+    <path d="M926 338 L944 338"/>
+    <path d="M849 98 L858 98"/>
+    <path d="M849 208 L858 208"/>
+    <path d="M849 318 L858 318"/>
+  </g>
+
+  <!-- ============ leaf clusters (swaying) ============ -->
+  <!-- cluster 1 : main stalk, upper -->
+  <g transform="translate(938,74)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-2 0 0;2.4 0 0;-1.1 0 0;-2 0 0" keyTimes="0;0.35;0.7;1" dur="7s" repeatCount="indefinite"/>
+      <path d="M0 0 C10 -3 20 -8 30 -14" stroke="#211d16" stroke-width="1.4" fill="none" opacity="0.6"/>
+      <path d="M0 0 C16 -9 40 -12 64 -4 C40 3 16 7 0 0 Z" fill="#211d16" opacity="0.8"/>
+      <path d="M0 0 C14 2 34 8 52 18 C32 14 12 6 0 0 Z" fill="#211d16" opacity="0.62" transform="rotate(9)"/>
+      <path d="M0 0 C12 -4 28 -14 42 -28 C30 -14 12 -4 0 0 Z" fill="#211d16" opacity="0.7" transform="rotate(-6) scale(1.1)"/>
+    </g>
+  </g>
+
+  <!-- cluster 2 : main stalk, middle -->
+  <g transform="translate(942,172)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="1.8 0 0;-2 0 0;0.8 0 0;1.8 0 0" keyTimes="0;0.4;0.75;1" dur="9s" repeatCount="indefinite"/>
+      <path d="M0 0 C12 0 24 4 36 10" stroke="#211d16" stroke-width="1.6" fill="none" opacity="0.55"/>
+      <path d="M0 0 C20 -6 50 -6 78 4 C50 8 20 8 0 0 Z" fill="#211d16" opacity="0.75"/>
+      <path d="M0 0 C16 6 38 16 56 30 C34 20 12 8 0 0 Z" fill="#211d16" opacity="0.58" transform="rotate(6)"/>
+      <path d="M0 0 C10 -6 24 -18 36 -34 C26 -18 10 -6 0 0 Z" fill="#211d16" opacity="0.68" transform="rotate(-8)"/>
+      <path d="M0 0 C8 2 18 8 26 16 C16 10 6 4 0 0 Z" fill="#211d16" opacity="0.5" transform="rotate(18) scale(0.9)"/>
+    </g>
+  </g>
+
+  <!-- cluster 3 : main stalk, lower -->
+  <g transform="translate(930,272)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-1.5 0 0;2 0 0;0.6 0 0;-1.5 0 0" keyTimes="0;0.3;0.65;1" dur="8s" repeatCount="indefinite"/>
+      <path d="M0 0 C10 4 20 10 28 18" stroke="#211d16" stroke-width="1.3" fill="none" opacity="0.5"/>
+      <path d="M0 0 C18 4 44 12 66 26 C42 20 18 10 0 0 Z" fill="#211d16" opacity="0.66"/>
+      <path d="M0 0 C14 -2 34 -6 52 -14 C34 -2 14 4 0 0 Z" fill="#211d16" opacity="0.55" transform="rotate(-4)"/>
+      <path d="M0 0 C8 4 18 12 24 22 C14 14 6 6 0 0 Z" fill="#211d16" opacity="0.45" transform="rotate(10)"/>
+    </g>
+  </g>
+
+  <!-- cluster 4 : left thin stalk -->
+  <g transform="translate(851,116)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="2 0 0;-1.8 0 0;0.5 0 0;2 0 0" keyTimes="0;0.35;0.7;1" dur="10s" repeatCount="indefinite"/>
+      <path d="M0 0 C-8 -2 -16 -6 -24 -12" stroke="#211d16" stroke-width="1.2" fill="none" opacity="0.5"/>
+      <path d="M0 0 C-14 -8 -34 -10 -54 -3 C-34 4 -14 6 0 0 Z" fill="#211d16" opacity="0.55"/>
+      <path d="M0 0 C-12 2 -28 8 -42 18 C-26 12 -10 5 0 0 Z" fill="#211d16" opacity="0.45" transform="rotate(-7)"/>
+      <path d="M0 0 C-10 -4 -22 -12 -32 -24 C-22 -12 -8 -4 0 0 Z" fill="#211d16" opacity="0.5" transform="rotate(5) scale(0.95)"/>
+    </g>
+  </g>
+
+  <!-- cluster 5 : mid-right stalk -->
+  <g transform="translate(1018,146)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-2.2 0 0;1.6 0 0;-0.4 0 0;-2.2 0 0" keyTimes="0;0.4;0.7;1" dur="6.5s" repeatCount="indefinite"/>
+      <path d="M0 0 C8 -2 16 -6 24 -12" stroke="#211d16" stroke-width="1.2" fill="none" opacity="0.45"/>
+      <path d="M0 0 C14 -7 34 -9 52 -3 C34 3 14 5 0 0 Z" fill="#211d16" opacity="0.45"/>
+      <path d="M0 0 C10 3 24 9 36 19 C22 13 8 5 0 0 Z" fill="#211d16" opacity="0.38" transform="rotate(8)"/>
+      <path d="M0 0 C8 -4 18 -12 26 -24 C18 -12 6 -4 0 0 Z" fill="#211d16" opacity="0.4" transform="rotate(-5) scale(0.9)"/>
+    </g>
+  </g>
+
+  <!-- cluster 6 : mid-right stalk, lower -->
+  <g transform="translate(1015,262)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="1.4 0 0;-2 0 0;0.8 0 0;1.4 0 0" keyTimes="0;0.35;0.7;1" dur="8.5s" repeatCount="indefinite"/>
+      <path d="M0 0 C8 3 16 8 22 14" stroke="#211d16" stroke-width="1.1" fill="none" opacity="0.4"/>
+      <path d="M0 0 C14 3 32 10 46 20 C30 16 12 8 0 0 Z" fill="#211d16" opacity="0.4"/>
+      <path d="M0 0 C10 -2 24 -6 36 -12 C24 -2 10 3 0 0 Z" fill="#211d16" opacity="0.35" transform="rotate(-3)"/>
+      <path d="M0 0 C6 3 14 9 18 17 C10 11 4 5 0 0 Z" fill="#211d16" opacity="0.3" transform="rotate(12)"/>
+    </g>
+  </g>
+
+  <!-- ============ ground wash ============ -->
+  <g stroke="#211d16" fill="none" stroke-linecap="round">
+    <path d="M770 396 C840 388 920 392 990 394 C1050 396 1100 392 1140 394" stroke-width="6" opacity="0.12"/>
+    <path d="M800 404 C860 399 930 401 1020 402" stroke-width="3" opacity="0.08"/>
+  </g>
+
+  <!-- ============ portrait medallion : a stone at the foot ============ -->
+  <g transform="translate(884,338)">
+    <circle r="52" fill="#211d16" opacity="0.05"/>
+    <path d="M-34 14 C-40 -10 -28 -34 -4 -40 C20 -46 38 -28 40 -6 C42 12 32 30 12 38 C-8 46 -28 36 -34 14 Z" fill="#211d16" opacity="0.45"/>
+    <path d="M-26 20 C-34 0 -24 -24 -2 -30 C18 -36 34 -20 34 0 C34 18 20 32 2 34 C-12 36 -22 30 -26 20 Z" fill="#8a8377" opacity="0.18"/>
+    <path d="M-30 -6 C-30 -28 -12 -42 10 -38 C28 -34 38 -18 34 0 C26 -16 8 -26 -10 -20 C-20 -17 -27 -12 -30 -6 Z" fill="#211d16" opacity="0.75"/>
+    <path d="M-36 34 C-22 24 -8 21 2 23 C14 25 26 30 36 40" stroke="#211d16" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round"/>
+    <circle r="52" fill="none" stroke="#211d16" stroke-width="1.2" opacity="0.35" stroke-dasharray="70 18 40 26"/>
+    <circle cx="-16" cy="10" r="1.6" fill="#211d16" opacity="0.6"/>
+    <circle cx="6" cy="12" r="1.2" fill="#211d16" opacity="0.5"/>
+    <circle cx="18" cy="-6" r="1.4" fill="#c2502a" opacity="0.55"/>
+  </g>
+
+  <!-- ============ twinkling ink dots ============ -->
+  <g fill="#211d16">
+    <circle cx="640" cy="70" r="2.2">
+      <animate attributeName="opacity" values="0.05;0.6;0.05" dur="5s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="706" cy="212" r="1.7">
+      <animate attributeName="opacity" values="0.05;0.5;0.05" dur="6.2s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="612" cy="330" r="2">
+      <animate attributeName="opacity" values="0.05;0.55;0.05" dur="4.6s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="44" r="1.5">
+      <animate attributeName="opacity" values="0.05;0.45;0.05" dur="5.5s" begin="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1080" cy="76" r="2.1">
+      <animate attributeName="opacity" values="0.05;0.55;0.05" dur="5.8s" begin="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1150" cy="304" r="1.6">
+      <animate attributeName="opacity" values="0.05;0.5;0.05" dur="7s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1120" cy="190" r="1.3">
+      <animate attributeName="opacity" values="0.05;0.4;0.05" dur="4.9s" begin="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="768" cy="360" r="1.8">
+      <animate attributeName="opacity" values="0.05;0.45;0.05" dur="6.5s" begin="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- ============ type block ============ -->
+  <text x="90" y="168" font-family="Georgia,serif" font-size="76" letter-spacing="8" fill="#211d16">ALI MALIK</text>
+  <text x="92" y="226" font-family="'Noto Naskh Arabic','Amiri','Scheherazade New',serif" font-size="46" fill="#c2502a">علي مالك</text>
+  <text x="94" y="262" font-family="Georgia,serif" font-style="italic" font-size="22" fill="#8a8377">fullstack engineer</text>
+  <text x="94" y="292" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11" letter-spacing="3" fill="#8a8377">GITHUB / ALIMALIKALI</text>
+
+  <!-- ============ brush line : draws itself once ============ -->
+  <path d="M90 312 C170 309 260 314 350 311 C420 309 480 312 530 310" stroke="#211d16" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="450 450">
+    <animate attributeName="stroke-dashoffset" from="450" to="0" dur="3s" fill="freeze"/>
+  </path>
+
+  <!-- ============ seal ============ -->
+  <g transform="translate(90,330)">
+    <rect width="48" height="48" rx="3" fill="#c2502a"/>
+    <rect x="4" y="4" width="40" height="40" rx="2" fill="none" stroke="#f6efe0" stroke-width="1.4" opacity="0.7"/>
+    <text x="24" y="35" font-family="'Noto Naskh Arabic','Amiri','Scheherazade New',serif" font-size="30" fill="#f6efe0" text-anchor="middle">ع</text>
+  </g>
+</svg>
