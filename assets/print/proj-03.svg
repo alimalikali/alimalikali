@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="206" role="img" aria-label="pup-portman: Find and kill processes on any port.">
+<rect width="420" height="206" fill="#f4efe3"/>
+<rect x="6" y="6" width="408" height="194" fill="none" stroke="#12141a" stroke-width="2"/>
+<rect x="6" y="6" width="408" height="8" fill="#f2c14e"/>
+<text x="24" y="46" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#6b6459">★ 03 · CLI</text>
+<rect x="270" y="16" width="120" height="26" fill="#12141a"/><text x="330" y="34" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#f2c14e">LIVE</text>
+<text x="24" y="86" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="30" font-weight="800" fill="#12141a">PUP-PORTMAN</text>
+<text x="24" y="120" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="15" fill="#6b6459">Find and kill processes on any port.</text>
+<g><rect x="24" y="150" width="97" height="28" fill="#f4efe3" stroke="#12141a" stroke-width="2"/><text x="72" y="169" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#12141a">JavaScript</text></g>
+</svg>

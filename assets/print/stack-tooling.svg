@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="118" role="img" aria-label="TOOLING">
+<rect width="420" height="118" fill="#f4efe3"/>
+<rect x="6" y="6" width="408" height="106" fill="none" stroke="#12141a" stroke-width="2"/>
+<rect x="6" y="6" width="408" height="22" fill="#12141a"/>
+<text x="20" y="23" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" letter-spacing="3" fill="#f4efe3">TOOLING</text>
+<g><rect x="20" y="26" width="40" height="28" fill="#f4efe3" stroke="#12141a" stroke-width="2"/><text x="40" y="45" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#12141a">Git</text></g><g><rect x="68.18" y="26" width="64" height="28" fill="#f4efe3" stroke="#12141a" stroke-width="2"/><text x="100" y="45" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#12141a">Docker</text></g><g><rect x="140.54000000000002" y="26" width="56" height="28" fill="#f4efe3" stroke="#12141a" stroke-width="2"/><text x="169" y="45" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#12141a">Linux</text></g><g><rect x="204.84000000000003" y="26" width="105" height="28" fill="#f4efe3" stroke="#12141a" stroke-width="2"/><text x="257" y="45" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="13" fill="#12141a">Claude Code</text></g>
+</svg>

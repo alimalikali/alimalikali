@@ -1,56 +1,80 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Ali Malik · fullstack engineer" />
+<img src="assets/print/hero.svg" width="100%" alt="Ali Malik · full-stack developer" />
 
 </div>
 
-Fullstack engineer with a decade of experience shipping web apps, AI pipelines, developer tooling and security scanners. I work across the stack: database schema to the pixel a user clicks.
+<div align="center">
 
-Fastest way in: [ali.polymath.dev@gmail.com](mailto:ali.polymath.dev@gmail.com)
+<img src="assets/print/ticker-top.svg" alt="builds it, ships it, breaks it, fixes it" />
 
-## Stack
+</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,rust,react,nextjs,nodejs,tailwind,postgres,redis,docker,linux,git,electron,expo&perline=8" alt="TypeScript, JavaScript, Python, Rust, React, Next.js, Node.js, Tailwind, PostgreSQL, Redis, Docker, Linux, Git, Electron, Expo" />
-</p>
+<div align="center">
 
-TypeScript for most work, Python for ML and computer vision, Rust for CLIs that need speed without dependencies.
+<img src="assets/print/years.svg" width="100%" alt="10+ years · fullstack engineer shipping production web, mobile, desktop and AI systems" />
 
-## Selected work
+</div>
 
-<p align="center">
-  <a href="https://github.com/alimalikali/MCPClinic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=MCPClinic&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="MCPClinic" /></a>
-  <a href="https://github.com/alimalikali/IntentLedger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=IntentLedger&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="IntentLedger" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/alimalikali/pup-portman"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=pup-portman&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="pup-portman" /></a>
-  <a href="https://github.com/alimalikali/Ledgerly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=Ledgerly&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" alt="Ledgerly" /></a>
-</p>
+<div align="center">
 
-Also: a fully-local video pipeline that turns long videos into captioned vertical shorts with no paid APIs, and a Windows/Linux port-killer CLI with zero dependencies.
+<a href="https://alizulfiqarmalik.vercel.app/"><img src="assets/print/buttons.svg" width="100%" alt="Portfolio, email, LinkedIn, all repos" /></a>
+
+</div>
+
+<div align="center">
+
+<img src="assets/print/location.svg" width="100%" alt="Based in Pakistan · PKT UTC+5 · open to remote" />
+
+</div>
+
+<div align="center">
+
+<img src="assets/print/section-01.svg" width="100%" alt="01 · Stack" />
+
+</div>
+
+<table align="center" border="0" cellspacing="10" cellpadding="0">
+<tr>
+<td><img src="assets/print/stack-frontend.svg" alt="Frontend: React, Next.js, TypeScript, Tailwind, HTML/CSS" /></td>
+<td><img src="assets/print/stack-backend.svg" alt="Backend: Node.js, Python, PostgreSQL, Redis, Rust" /></td>
+</tr>
+<tr>
+<td><img src="assets/print/stack-mobile.svg" alt="Mobile: React Native, Expo, Electron" /></td>
+<td><img src="assets/print/stack-tooling.svg" alt="Tooling: Git, Docker, Linux, Claude Code" /></td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="assets/print/section-02.svg" width="100%" alt="02 · Work" />
+
+</div>
+
+<table align="center" border="0" cellspacing="10" cellpadding="0">
+<tr>
+<td><a href="https://github.com/alimalikali/MCPClinic"><img src="assets/print/proj-01.svg" alt="MCPClinic" /></a></td>
+<td><a href="https://github.com/alimalikali/IntentLedger"><img src="assets/print/proj-02.svg" alt="IntentLedger" /></a></td>
+<td><a href="https://github.com/alimalikali/pup-portman"><img src="assets/print/proj-03.svg" alt="pup-portman" /></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/alimalikali/Ledgerly"><img src="assets/print/proj-04.svg" alt="Ledgerly" /></a></td>
+<td><a href="https://github.com/alimalikali/Viral-Shorts-AI"><img src="assets/print/proj-05.svg" alt="Viral-Shorts-AI" /></a></td>
+<td><a href="https://github.com/alimalikali/debate-lab"><img src="assets/print/proj-06.svg" alt="debate-lab" /></a></td>
+</tr>
+</table>
 
 ## Numbers
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alimalikali&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" height="165" alt="Ali's GitHub stats: stars, commits, PRs, issues" />
+  <img src="https://github-readme-stats.vercel.app/api?username=alimalikali&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&icon_color=e8a33d&hide_border=true" height="165" alt="Ali's GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimalikali&layout=compact&langs_count=8&bg_color=0b0e14&title_color=e8a33d&text_color=e8e3da&hide_border=true" height="165" alt="Most used languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=alimalikali&background=0b0e14&title_color=e8a33d&text_color=e8e3da&ring=e8a33d&fire=e8a33d&currStreakLabel=e8a33d&sideLabels=a49d92&dates=a49d92&hide_border=true" height="165" alt="Contribution streak" />
 </p>
 
 ## Contributions
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/alimalikali/alimalikali/output/snake-dark.svg" alt="Contribution graph eaten by a snake, regenerated daily" />
-</p>
-
-## Contact
-
-<p align="center">
-  <a href="https://alizulfiqarmalik.vercel.app/"><img src="https://img.shields.io/badge/portfolio-alizulfiqarmalik.vercel.app-e8a33d?style=for-the-badge&logo=vercel&logoColor=0b0e14&labelColor=0b0e14" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/alizulfiqarmalik"><img src="https://img.shields.io/badge/linkedin-alizulfiqarmalik-e8a33d?style=for-the-badge&logo=linkedin&logoColor=0b0e14&labelColor=0b0e14" alt="LinkedIn" /></a>
-  <a href="mailto:ali.polymath.dev@gmail.com"><img src="https://img.shields.io/badge/email-ali.polymath.dev@gmail.com-e8a33d?style=for-the-badge&logo=gmail&logoColor=0b0e14&labelColor=0b0e14" alt="Email" /></a>
 </p>
 
 <div align="center">
