@@ -1,74 +1,89 @@
-<h1 align="center">Ali Malik</h1>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=ALI%20MALIK&fontSize=70&fontAlignY=30&desc=fullstack%20engineer%20%C2%B7%20builds%20it%2C%20ships%20it%2C%20then%20tries%20to%20break%20it&descAlignY=52&descSize=17" width="100%" alt="header" />
+
+</div>
+
+> I write code like an editor cuts film: remove everything that doesn't serve the story.
+
+## I. The Short Version
+
+<details>
+<summary><b>I'm hiring →</b> (the 10-second pitch)</summary>
+<br/>
+
+Fullstack engineer, a decade of shipping end to end. Web apps, AI pipelines, developer tooling, security scanners. Comfortable owning a feature from database schema to the pixel the user clicks. If it needs to run offline, be self-hosted, or survive a hostile input, I've probably built that before.
+
+Open to interesting problems. Fastest way in: [email](mailto:ali.polymath.dev@gmail.com).
+</details>
+
+<details>
+<summary><b>I'm a dev →</b> (the stack)</summary>
+<br/>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=640&lines=Fullstack+dev+%C2%B7+security+scanners+%40+Contrive;I+build+things+that+find+holes+in+other+things.;TypeScript+%C2%B7+Python+%C2%B7+Rust+%C2%B7+LLM+agents" alt="typing" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,rust,react,nextjs,nodejs,tailwind,postgres,redis,docker,linux,git,electron,expo&perline=8" alt="stack" />
 </p>
 
-```console
-ali@contrive:~$ whoami
-ali malik · fullstack developer · 10y · DigiSec security scanner @ Contrive Solutions
+Main lanes: TypeScript everywhere, Python for ML/vision, Rust when a CLI has to be fast and dependency-free.
+</details>
 
-ali@contrive:~$ nmap -sV localhost
-PORT      STATE  SERVICE       VERSION
-22/tcp    open   ssh           remote-debugging
-443/tcp   open   https         typescript · react · next.js
-8080/tcp  open   rust-axum     cli tools
-1337/tcp  open   llm-agent     claude-code
+<details>
+<summary><b>I'm just curious →</b> (random cuts from the floor)</summary>
+<br/>
 
-ali@contrive:~$ cat /etc/motd
-Pakistan · UTC+5 · if it compiles, it ships; if it scans, it must fail closed.
-```
+- Built a fully-local video pipeline: long video in, captioned vertical shorts out. No paid APIs.
+- Wrote a port-killer CLI with zero dependencies, because `lsof | grep` is a lifestyle choice with consequences.
+- Reads other people's code for weaknesses professionally. Testifies for the defense of `localhost` no longer.
+- Will refactor your 800-line component on request. Expect a PR.
+</details>
 
-## `$ cat vuln_report.txt`
+## II. Featured Cuts
 
-| ID | Finding | CVSS | Status |
-|---|---|---|---|
-| ALI-001 | Ships to production without a checklist | 9.8 | Mitigated — tests before merge |
-| ALI-002 | Reads other people's code for weaknesses, for a living | 7.5 | Accepted risk — by design |
-| ALI-003 | Trusts `localhost` | 6.1 | Patched — paranoia installed |
-| ALI-004 | Will refactor your 800-line component on request | 4.3 | Open — expect a PR |
-| ALI-005 | Works 4 years without burnout | 0.0 | Informational — no fix available |
+<p align="center">
+  <a href="https://github.com/alimalikali/Viral-Shorts-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=Viral-Shorts-AI&theme=tokyonight&hide_border=true" alt="Viral-Shorts-AI" /></a>
+  <a href="https://github.com/alimalikali/pup_dev"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=pup_dev&theme=tokyonight&hide_border=true" alt="pup_dev" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/alimalikali/paraglide"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=paraglide&theme=tokyonight&hide_border=true" alt="paraglide" /></a>
+  <a href="https://github.com/alimalikali/pup-portman"><img src="https://github-readme-stats.vercel.app/api/pin/?username=alimalikali&repo=pup-portman&theme=tokyonight&hide_border=true" alt="pup-portman" /></a>
+</p>
+
+## III. The Numbers
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=alimalikali&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimalikali&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="top langs" />
 </p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=alimalikali&theme=tokyonight&hide_border=true" height="165" alt="streak" />
 </p>
 
-## `$ ls ~/projects`
-
-| Repo | What |
-|---|---|
-| **[pup_dev](https://github.com/alimalikali/pup_dev)** | Security scanner for web apps — finds vulns in AI-written and human-written code |
-| **[Viral-Shorts-AI](https://github.com/alimalikali/Viral-Shorts-AI)** | Self-hosted, fully-local pipeline: long video in, 9:16 captioned shorts out. No paid APIs |
-| **[paraglide](https://github.com/alimalikali/paraglide)** | Screen agent for Linux (X11), built on Freefall |
-| **[pup-portman](https://github.com/alimalikali/pup-portman)** | Cross-platform CLI: find and kill processes on any port. Zero deps |
-| **[Ledgerly](https://github.com/alimalikali/Ledgerly)** | Expense tracker desktop app (Electron) |
-| **[create-claude-setup](https://github.com/alimalikali/create-claude-setup)** | Scaffold a production-grade `.claude/` into any repo |
-
-## `$ which skills`
+## IV. The Graph
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,rust,react,nextjs,nodejs,tailwind,postgres,redis,docker,linux,git,electron,expo&perline=8" alt="skills" />
+  <img src="https://raw.githubusercontent.com/alimalikali/alimalikali/output/snake-dark.svg" alt="contribution graph, eaten daily by a snake" />
 </p>
 
-## `$ ./contribution_snake --eat-graph`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/alimalikali/alimalikali/output/snake-dark.svg" alt="snake" />
-</p>
+## V. Credits
 
 <p align="center">
   <a href="https://alizulfiqarmalik.vercel.app/"><img src="https://img.shields.io/badge/portfolio-alizulfiqarmalik.vercel.app-3FB950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="portfolio" /></a>
   <a href="https://www.linkedin.com/in/alizulfiqarmalik"><img src="https://img.shields.io/badge/linkedin-alizulfiqarmalik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="linkedin" /></a>
-  <a href="mailto:ali.malik@contrivesolution.com"><img src="https://img.shields.io/badge/email-ali.malik@contrivesolution.com-3FB950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="email" /></a>
+  <a href="mailto:ali.polymath.dev@gmail.com"><img src="https://img.shields.io/badge/email-ali.polymath.dev@gmail.com-3FB950?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="email" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=3FB950&style=flat-square" alt="visitors" />
-</p>
+<details>
+<summary><i>post-credits scene</i></summary>
+<br/>
+
+No sequel planned. This profile is a single release, updated in place.
+</details>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="footer" />
+
+<img src="https://komarev.com/ghpvc/?username=alimalikali&label=visitors&color=3FB950&style=flat-square" alt="visitors" />
+
+</div>
